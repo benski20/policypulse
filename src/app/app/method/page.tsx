@@ -1,13 +1,10 @@
 import type { Metadata } from "next";
-import { connection } from "next/server";
-import { Suspense } from "react";
 import { Change, Label, PageHeader, SectionTitle, formatDate } from "@/components/ui";
 import { industryName } from "@/lib/industries";
 import { getBacktest, getPrecedentLibrary, type Backtest, type SimulationScore } from "@/lib/precedentLibrary";
-import { trackSummary } from "@/lib/trackRecord";
-import { CalibrationChart, ErrorPair, ExposureChart, FallChart, LibraryYears } from "@/components/method/MethodCharts";
+import { CalibrationChart, ExposureChart, FallChart, LibraryYears } from "@/components/method/MethodCharts";
 
-export const metadata: Metadata = { title: "Method & track record · PolicyPulse" };
+export const metadata: Metadata = { title: "Method · PolicyPulse" };
 
 // Paths are cumulative log returns; show them as simple returns.
 const simple = (x: number) => Math.exp(x) - 1;
@@ -64,19 +61,6 @@ export default async function MethodPage() {
         </section>
       )}
 
-      {bt && (
-        <section className="mb-20">
-          <SectionTitle description="Each was tested with a rule fixed in advance; only ideas that passed are used">Ideas tested</SectionTitle>
-          <Scorecard bt={bt} />
-        </section>
-      )}
-
-      <section className="mb-20">
-        <SectionTitle description="Logged from today forward, never edited, graded as each horizon passes">Live track record</SectionTitle>
-        <Suspense fallback={<div className="h-24 bg-sand/40" />}>
-          <Forward />
-        </Suspense>
-      </section>
 
       {lib.cases.length > 0 && (
         <section className="mb-20">
@@ -170,68 +154,6 @@ function Pipeline({ bt }: { bt: Backtest | null }) {
   );
 }
 
-function Scorecard({ bt }: { bt: Backtest }) {
-  const six = bt.horizons.find((h) => h.days === 126) ?? bt.horizons.at(-1)!;
-  const sim = bt.simulation;
-  const brier = (rows: SimulationScore[]) => rows.reduce((t, h) => t + h.brierDrop, 0);
-  type Card = { name: string; status: "used" | "partly" | "rejected"; verdict: string; detail?: React.ReactNode; note: string };
-  const cards: Card[] = [
-    { name: "Prediction-market odds", status: "used", verdict: "Used when available", note: "Only when a stock has moved reliably with a market’s odds on the policy (t ≥ 2)." },
-    {
-      name: "Precedent averages",
-      status: "partly",
-      verdict: `Used at ${pct(bt.analogWeight)} weight`,
-      detail: <ErrorPair withIt={six.analog.maeFull} without={six.analog.maeZero} />,
-      note: "Error at 6 months, vs assuming no effect.",
-    },
-    ...(sim
-      ? sim.variants.map(
-          (v): Card => ({
-            name: v.label,
-            status: v.mode === sim.chosen ? "used" : "rejected",
-            verdict: v.mode === sim.chosen ? "Used for ranges" : !v.checks.calibrated ? "Rejected: ranges off target" : "Rejected",
-            detail: <ErrorPair withIt={brier(v.scores)} without={brier(sim.normal.scores)} unit="" />,
-            note: "20% fall error, vs the plain bell curve.",
-          }),
-        )
-      : []),
-    ...(bt.reaction
-      ? [
-          {
-            name: "Reaction to an earlier vote",
-            status: bt.reaction.ships ? "used" : "rejected",
-            verdict: bt.reaction.ships ? "Used" : "Rejected: no predictive value",
-            detail: <ErrorPair withIt={bt.reaction.horizons.at(-1)!.maeModel} without={bt.reaction.horizons.at(-1)!.maeZero} />,
-            note: "Error at 6 months, vs assuming no effect.",
-          } as Card,
-        ]
-      : []),
-    ...(bt.swings
-      ? [
-          {
-            name: "Bigger swings around votes",
-            status: bt.swings.signing.ships || bt.swings.passage.ships ? "used" : "rejected",
-            verdict: bt.swings.signing.ships || bt.swings.passage.ships ? "Used" : "Rejected: not reliable",
-            note: `The typical law was ${bt.swings.signing.medianLawRatio.toFixed(1)}× as volatile as normal around signing; a few turbulent ones skew the average.`,
-          } as Card,
-        ]
-      : []),
-  ];
-  const chip = { used: "bg-ink text-cream", partly: "bg-sand text-ink", rejected: "border border-ink/20 text-ink/55" };
-  return (
-    <div className="grid grid-cols-1 gap-px bg-ink/10 sm:grid-cols-2 lg:grid-cols-4">
-      {cards.map((c) => (
-        <div key={c.name} className="flex flex-col bg-cream p-5">
-          <span className={`self-start px-2 py-0.5 text-[10px] font-medium uppercase tracking-[0.14em] ${chip[c.status]}`}>{c.verdict}</span>
-          <p className="mt-4 font-serif text-lg font-medium leading-snug">{c.name}</p>
-          {c.detail && <div className="mt-4">{c.detail}</div>}
-          <p className="mt-3 text-[11px] font-light leading-relaxed text-ink/50">{c.note}</p>
-        </div>
-      ))}
-    </div>
-  );
-}
-
 function LibraryTable({ lib }: { lib: Awaited<ReturnType<typeof getPrecedentLibrary>> }) {
   return (
     <div className="overflow-x-auto">
@@ -317,30 +239,6 @@ function PolicyEffectTable({ bt }: { bt: Backtest }) {
   );
 }
 
-async function Forward() {
-  await connection();
-  const s = await trackSummary();
-  if (!s.entries)
-    return (
-      <p className="max-w-2xl text-sm font-light leading-relaxed text-ink/70">
-        Projections are recorded as they are shown for pending policies. None have been recorded yet; the first one-month results appear about a month after the first entry.
-      </p>
-    );
-  return (
-    <div className="grid grid-cols-1 gap-px bg-ink/10 sm:grid-cols-3">
-      {[
-        { value: s.entries.toLocaleString(), label: "projections recorded" },
-        { value: `${s.policies} / ${s.companies}`, label: "policies / companies" },
-        { value: formatDate(s.first), label: "first entry; one-month grading starts about a month later" },
-      ].map((c) => (
-        <div key={c.label} className="bg-cream p-6">
-          <p className="tabular font-serif text-3xl font-medium tracking-tight">{c.value}</p>
-          <p className="mt-2 text-xs font-light text-ink/60">{c.label}</p>
-        </div>
-      ))}
-    </div>
-  );
-}
 
 function SimulationSection({ sim }: { sim: NonNullable<Backtest["simulation"]> }) {
   const rows: { name: string; data: SimulationScore[]; chosen: boolean; passes?: boolean }[] = [

@@ -458,7 +458,7 @@ export function ProjectionView({ set, mode }: { set: ProjectionSet; mode: Scenar
                 {set.backtestLaws && set.analogWeight < 1 ? (
                   <>
                     In a test on {set.backtestLaws} past laws, that average did not predict the next law’s effect better than assuming no effect, so the median uses it at only{" "}
-                    {Math.round(set.analogWeight * 100)}% weight (<a href="/app/method" className="underline underline-offset-2">see the track record</a>).{" "}
+                    {Math.round(set.analogWeight * 100)}% weight (<a href="/app/method" className="underline underline-offset-2">see the backtest</a>).{" "}
                   </>
                 ) : null}
                 {mode === "weighted"
