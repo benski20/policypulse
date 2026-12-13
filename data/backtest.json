@@ -1,0 +1,412 @@
+{
+ "generated": "2026-12-13",
+ "laws": 85,
+ "companies": 358,
+ "from": "2015-01-12",
+ "to": "2024-12-23",
+ "analogWeight": 0.11956158146393152,
+ "horizons": [
+  {
+   "label": "1 month",
+   "days": 21,
+   "n": 358,
+   "directionHitRate": 0.4888268156424581,
+   "positive": {
+    "laws": 76,
+    "companies": 304,
+    "mean": -0.007064364035087719,
+    "t": -0.5820712161003793
+   },
+   "negative": {
+    "laws": 20,
+    "companies": 54,
+    "mean": -0.06796316666666666,
+    "t": -2.076431425960968
+   },
+   "analog": {
+    "n": 354,
+    "maeFull": 0.08589210607395531,
+    "maeZero": 0.08131073446327688,
+    "closerShare": 0.403954802259887
+   },
+   "band80": {
+    "n": 354,
+    "coverage": 0.8163841807909604
+   }
+  },
+  {
+   "label": "3 months",
+   "days": 63,
+   "n": 358,
+   "directionHitRate": 0.5139664804469274,
+   "positive": {
+    "laws": 76,
+    "companies": 304,
+    "mean": -0.01824594298245614,
+    "t": -0.8820736670246846
+   },
+   "negative": {
+    "laws": 20,
+    "companies": 54,
+    "mean": -0.05427833333333334,
+    "t": -0.9906455551614256
+   },
+   "analog": {
+    "n": 354,
+    "maeFull": 0.1564664412195635,
+    "maeZero": 0.14066610169491517,
+    "closerShare": 0.4209039548022599
+   },
+   "band80": {
+    "n": 354,
+    "coverage": 0.7994350282485876
+   }
+  },
+  {
+   "label": "6 months",
+   "days": 126,
+   "n": 358,
+   "directionHitRate": 0.4888268156424581,
+   "positive": {
+    "laws": 76,
+    "companies": 304,
+    "mean": -0.037804736842105266,
+    "t": -1.2212787730057102
+   },
+   "negative": {
+    "laws": 20,
+    "companies": 54,
+    "mean": -0.1289008333333333,
+    "t": -2.602940076431535
+   },
+   "analog": {
+    "n": 354,
+    "maeFull": 0.20971045608599162,
+    "maeZero": 0.20275197740112993,
+    "closerShare": 0.4519774011299435
+   },
+   "band80": {
+    "n": 354,
+    "coverage": 0.7994350282485876
+   }
+  }
+ ],
+ "simulation": {
+  "cases": 354,
+  "rule": "A method replaces the bell curve if its 80% and 50% ranges are within 5 and 6 points of target at every horizon, its quantile loss is no worse, and its 20% fall predictions are strictly better; among methods that pass, the best at predicting falls is used",
+  "chosen": "bootstrapScaled",
+  "normal": {
+   "label": "Bell curve (current)",
+   "scores": [
+    {
+     "days": 21,
+     "n": 354,
+     "coverage80": 0.8022598870056498,
+     "coverage50": 0.5734463276836158,
+     "belowLow": 0.096045197740113,
+     "aboveHigh": 0.1016949152542373,
+     "pinball": 0.03435496732668616,
+     "brierAbove": 0.2533076963276838,
+     "brierDrop": 0.07778983898305077,
+     "predictedDrop": 0.06558757062146886,
+     "observedDrop": 0.096045197740113
+    },
+    {
+     "days": 63,
+     "n": 354,
+     "coverage80": 0.7994350282485876,
+     "coverage50": 0.4717514124293785,
+     "belowLow": 0.10734463276836158,
+     "aboveHigh": 0.09322033898305085,
+     "pinball": 0.05277417243839245,
+     "brierAbove": 0.25393432627118634,
+     "brierDrop": 0.1833472690677966,
+     "predictedDrop": 0.25686016949152535,
+     "observedDrop": 0.2768361581920904
+    },
+    {
+     "days": 126,
+     "n": 354,
+     "coverage80": 0.7909604519774012,
+     "coverage50": 0.4858757062146893,
+     "belowLow": 0.10451977401129943,
+     "aboveHigh": 0.10451977401129943,
+     "pinball": 0.07480023927497265,
+     "brierAbove": 0.24899821892655344,
+     "brierDrop": 0.22715173163841806,
+     "predictedDrop": 0.4685593220338984,
+     "observedDrop": 0.519774011299435
+    }
+   ]
+  },
+  "variants": [
+   {
+    "mode": "bootstrap",
+    "label": "Real daily moves",
+    "scores": [
+     {
+      "days": 21,
+      "n": 354,
+      "coverage80": 0.7627118644067796,
+      "coverage50": 0.5169491525423728,
+      "belowLow": 0.11864406779661017,
+      "aboveHigh": 0.11864406779661017,
+      "pinball": 0.03424735930654244,
+      "brierAbove": 0.2529538439265537,
+      "brierDrop": 0.07624282838983056,
+      "predictedDrop": 0.05484887005649716,
+      "observedDrop": 0.096045197740113
+     },
+     {
+      "days": 63,
+      "n": 354,
+      "coverage80": 0.7598870056497176,
+      "coverage50": 0.4152542372881356,
+      "belowLow": 0.11581920903954802,
+      "aboveHigh": 0.12429378531073447,
+      "pinball": 0.05253519285064204,
+      "brierAbove": 0.2533340663841807,
+      "brierDrop": 0.17426481355932197,
+      "predictedDrop": 0.22097457627118638,
+      "observedDrop": 0.2768361581920904
+     },
+     {
+      "days": 126,
+      "n": 354,
+      "coverage80": 0.7570621468926554,
+      "coverage50": 0.4378531073446328,
+      "belowLow": 0.1016949152542373,
+      "aboveHigh": 0.14124293785310735,
+      "pinball": 0.07474223999830665,
+      "brierAbove": 0.2486225134180793,
+      "brierDrop": 0.22208806567796596,
+      "predictedDrop": 0.4194844632768363,
+      "observedDrop": 0.519774011299435
+     }
+    ],
+    "checks": {
+     "calibrated": false,
+     "accuracyOk": true,
+     "fallsBetter": true
+    },
+    "passes": false
+   },
+   {
+    "mode": "studentT",
+    "label": "Fat tails",
+    "scores": [
+     {
+      "days": 21,
+      "n": 354,
+      "coverage80": 0.7966101694915254,
+      "coverage50": 0.5677966101694916,
+      "belowLow": 0.09887005649717515,
+      "aboveHigh": 0.10451977401129943,
+      "pinball": 0.034224528730796254,
+      "brierAbove": 0.25072870127118646,
+      "brierDrop": 0.07678700141242933,
+      "predictedDrop": 0.06161016949152543,
+      "observedDrop": 0.096045197740113
+     },
+     {
+      "days": 63,
+      "n": 354,
+      "coverage80": 0.7909604519774012,
+      "coverage50": 0.4661016949152542,
+      "belowLow": 0.11016949152542373,
+      "aboveHigh": 0.09887005649717515,
+      "pinball": 0.05281747021525244,
+      "brierAbove": 0.25408770762711885,
+      "brierDrop": 0.18238435663841793,
+      "predictedDrop": 0.24702966101694918,
+      "observedDrop": 0.2768361581920904
+     },
+     {
+      "days": 126,
+      "n": 354,
+      "coverage80": 0.7740112994350282,
+      "coverage50": 0.4774011299435028,
+      "belowLow": 0.10451977401129943,
+      "aboveHigh": 0.12146892655367232,
+      "pinball": 0.07496942617651758,
+      "brierAbove": 0.25039796680790977,
+      "brierDrop": 0.22629137641242952,
+      "predictedDrop": 0.45576129943502813,
+      "observedDrop": 0.519774011299435
+     }
+    ],
+    "checks": {
+     "calibrated": false,
+     "accuracyOk": true,
+     "fallsBetter": true
+    },
+    "passes": false
+   },
+   {
+    "mode": "ewma",
+    "label": "Recent volatility",
+    "scores": [
+     {
+      "days": 21,
+      "n": 354,
+      "coverage80": 0.8050847457627118,
+      "coverage50": 0.576271186440678,
+      "belowLow": 0.096045197740113,
+      "aboveHigh": 0.09887005649717515,
+      "pinball": 0.03416510074128604,
+      "brierAbove": 0.2529435628531074,
+      "brierDrop": 0.07859148163841809,
+      "predictedDrop": 0.07486158192090395,
+      "observedDrop": 0.096045197740113
+     },
+     {
+      "days": 63,
+      "n": 354,
+      "coverage80": 0.7994350282485876,
+      "coverage50": 0.4830508474576271,
+      "belowLow": 0.09887005649717515,
+      "aboveHigh": 0.1016949152542373,
+      "pinball": 0.05300658736397905,
+      "brierAbove": 0.25429016737288146,
+      "brierDrop": 0.1810649809322032,
+      "predictedDrop": 0.2677330508474574,
+      "observedDrop": 0.2768361581920904
+     },
+     {
+      "days": 126,
+      "n": 354,
+      "coverage80": 0.8050847457627118,
+      "coverage50": 0.4943502824858757,
+      "belowLow": 0.09322033898305085,
+      "aboveHigh": 0.1016949152542373,
+      "pinball": 0.07506882384903518,
+      "brierAbove": 0.24902666242937835,
+      "brierDrop": 0.22714601341807913,
+      "predictedDrop": 0.474834745762712,
+      "observedDrop": 0.519774011299435
+     }
+    ],
+    "checks": {
+     "calibrated": false,
+     "accuracyOk": true,
+     "fallsBetter": true
+    },
+    "passes": false
+   },
+   {
+    "mode": "bootstrapScaled",
+    "label": "Real moves, spread corrected",
+    "scores": [
+     {
+      "days": 21,
+      "n": 354,
+      "coverage80": 0.7853107344632768,
+      "coverage50": 0.5508474576271186,
+      "belowLow": 0.1016949152542373,
+      "aboveHigh": 0.11299435028248588,
+      "pinball": 0.034290849638063545,
+      "brierAbove": 0.2527780437853108,
+      "brierDrop": 0.07802452824858758,
+      "predictedDrop": 0.06043220338983052,
+      "observedDrop": 0.096045197740113
+     },
+     {
+      "days": 63,
+      "n": 354,
+      "coverage80": 0.7994350282485876,
+      "coverage50": 0.4717514124293785,
+      "belowLow": 0.10451977401129943,
+      "aboveHigh": 0.096045197740113,
+      "pinball": 0.05265033107864481,
+      "brierAbove": 0.25288792867231635,
+      "brierDrop": 0.17985075211864418,
+      "predictedDrop": 0.25113983050847455,
+      "observedDrop": 0.2768361581920904
+     },
+     {
+      "days": 126,
+      "n": 354,
+      "coverage80": 0.788135593220339,
+      "coverage50": 0.4830508474576271,
+      "belowLow": 0.1016949152542373,
+      "aboveHigh": 0.11016949152542373,
+      "pinball": 0.07457902272939758,
+      "brierAbove": 0.24824753389830517,
+      "brierDrop": 0.22397024293785325,
+      "predictedDrop": 0.4689774011299439,
+      "observedDrop": 0.519774011299435
+     }
+    ],
+    "checks": {
+     "calibrated": true,
+     "accuracyOk": true,
+     "fallsBetter": true
+    },
+    "passes": true
+   }
+  ]
+ },
+ "reaction": {
+  "laws": 85,
+  "companies": 353,
+  "skipped": 5,
+  "signal": "Market-adjusted move from 2 trading days before to 5 after the first chamber passage",
+  "rule": "Ships if, with each law held out, it beats no effect at 1, 3 and 6 months, and the slope is positive with t of at least 2 at some horizon",
+  "ships": false,
+  "horizons": [
+   {
+    "days": 21,
+    "n": 353,
+    "slope": -0.11251207947343661,
+    "t": -1.4942752046403023,
+    "maeModel": 0.06227435450464902,
+    "maeZero": 0.06220841125631237,
+    "expectedDirectionMean": -0.007943734104453605
+   },
+   {
+    "days": 63,
+    "n": 353,
+    "slope": -0.08697752226897675,
+    "t": -0.4562091325200313,
+    "maeModel": 0.12117939402909923,
+    "maeZero": 0.12034833518369133,
+    "expectedDirectionMean": -0.009546640727326364
+   },
+   {
+    "days": 126,
+    "n": 353,
+    "slope": -0.21688253176243977,
+    "t": -1.14813837143863,
+    "maeModel": 0.17615560486758752,
+    "maeZero": 0.1752676787874259,
+    "expectedDirectionMean": -0.023977396527462353
+   }
+  ]
+ },
+ "swings": {
+  "window": "5 trading days centred on the event; baseline: market-adjusted daily moves over the 200 trading days ending 30 before the first event",
+  "rule": "Ships for an event type if its law-level extra variance has t of at least 2 and widening by the held-out multiplier improves the log score",
+  "passage": {
+   "laws": 85,
+   "companies": 354,
+   "varianceRatio": 1.9741717294252372,
+   "medianLawRatio": 0.6975512731615134,
+   "t": 1.4489547940498824,
+   "logScoreGainPerCase": 0.24241847277566422,
+   "coverage80Widened": 0.9180790960451978,
+   "coverage80Normal": 0.8220338983050848,
+   "ships": false
+  },
+  "signing": {
+   "laws": 85,
+   "companies": 354,
+   "varianceRatio": 2.361932246110569,
+   "medianLawRatio": 0.7184185669484692,
+   "t": 1.819026411357849,
+   "logScoreGainPerCase": 0.23596199077057498,
+   "coverage80Widened": 0.9322033898305084,
+   "coverage80Normal": 0.8050847457627118,
+   "ships": false
+  }
+ }
+}

@@ -1,0 +1,2363 @@
+[
+ {
+  "id": "114-hr-2",
+  "congress": 114,
+  "type": "hr",
+  "number": "2",
+  "identifier": "H.R. 2 (114th)",
+  "law": "114-10",
+  "title": "Medicare Access and CHIP Reauthorization Act of 2015",
+  "signed": "2015-04-16",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "114-s-1356",
+  "congress": 114,
+  "type": "s",
+  "number": "1356",
+  "identifier": "S. 1356 (114th)",
+  "law": "114-92",
+  "title": "National Defense Authorization Act for Fiscal Year 2016",
+  "signed": "2015-11-25",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "114-hr-2262",
+  "congress": 114,
+  "type": "hr",
+  "number": "2262",
+  "identifier": "H.R. 2262 (114th)",
+  "law": "114-90",
+  "title": "U.S. Commercial Space Launch Competitiveness Act",
+  "signed": "2015-11-25",
+  "industries": [
+   "defense",
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "114-hr-639",
+  "congress": 114,
+  "type": "hr",
+  "number": "639",
+  "identifier": "H.R. 639 (114th)",
+  "law": "114-89",
+  "title": "Improving Regulatory Transparency for New Medical Therapies Act",
+  "signed": "2015-11-25",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "114-hr-3996",
+  "congress": 114,
+  "type": "hr",
+  "number": "3996",
+  "identifier": "H.R. 3996 (114th)",
+  "law": "114-87",
+  "title": "Surface Transportation Extension Act of 2015, Part II",
+  "signed": "2015-11-20",
+  "industries": [
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "114-hr-1314",
+  "congress": 114,
+  "type": "hr",
+  "number": "1314",
+  "identifier": "H.R. 1314 (114th)",
+  "law": "114-74",
+  "title": "Bipartisan Budget Act of 2015",
+  "signed": "2015-11-02",
+  "industries": [
+   "defense",
+   "healthcare"
+  ]
+ },
+ {
+  "id": "114-hr-3819",
+  "congress": 114,
+  "type": "hr",
+  "number": "3819",
+  "identifier": "H.R. 3819 (114th)",
+  "law": "114-73",
+  "title": "Surface Transportation Extension Act of 2015",
+  "signed": "2015-10-29",
+  "industries": [
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "114-hr-3116",
+  "congress": 114,
+  "type": "hr",
+  "number": "3116",
+  "identifier": "H.R. 3116 (114th)",
+  "law": "114-72",
+  "title": "Quarterly Financial Report Reauthorization Act",
+  "signed": "2015-10-22",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "114-hr-1624",
+  "congress": 114,
+  "type": "hr",
+  "number": "1624",
+  "identifier": "H.R. 1624 (114th)",
+  "law": "114-60",
+  "title": "Protecting Affordable Coverage for Employees Act",
+  "signed": "2015-10-07",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "114-hr-2051",
+  "congress": 114,
+  "type": "hr",
+  "number": "2051",
+  "identifier": "H.R. 2051 (114th)",
+  "law": "114-54",
+  "title": "Agriculture Reauthorizations Act of 2015",
+  "signed": "2016-02-08",
+  "industries": [
+   "agriculture"
+  ]
+ },
+ {
+  "id": "114-hr-719",
+  "congress": 114,
+  "type": "hr",
+  "number": "719",
+  "identifier": "H.R. 719 (114th)",
+  "law": "114-53",
+  "title": "Continuing Appropriations Act, 2016",
+  "signed": "2015-09-30",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "114-hr-23",
+  "congress": 114,
+  "type": "hr",
+  "number": "23",
+  "identifier": "H.R. 23 (114th)",
+  "law": "114-52",
+  "title": "National Windstorm Impact Reduction Act Reauthorization of 2015",
+  "signed": "2015-09-30",
+  "industries": [
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "114-hr-3236",
+  "congress": 114,
+  "type": "hr",
+  "number": "3236",
+  "identifier": "H.R. 3236 (114th)",
+  "law": "114-41",
+  "title": "Surface Transportation and Veterans Health Care Choice Improvement Act of 2015",
+  "signed": "2015-07-31",
+  "industries": [
+   "infrastructure",
+   "healthcare"
+  ]
+ },
+ {
+  "id": "114-hr-1295",
+  "congress": 114,
+  "type": "hr",
+  "number": "1295",
+  "identifier": "H.R. 1295 (114th)",
+  "law": "114-27",
+  "title": "Trade Preferences Extension Act of 2015",
+  "signed": "2015-06-29",
+  "industries": [
+   "trade",
+   "agriculture"
+  ]
+ },
+ {
+  "id": "114-hr-26",
+  "congress": 114,
+  "type": "hr",
+  "number": "26",
+  "identifier": "H.R. 26 (114th)",
+  "law": "114-1",
+  "title": "Terrorism Risk Insurance Program Reauthorization Act of 2015",
+  "signed": "2015-01-12",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "114-hr-2048",
+  "congress": 114,
+  "type": "hr",
+  "number": "2048",
+  "identifier": "H.R. 2048 (114th)",
+  "law": "114-23",
+  "title": "USA FREEDOM Act of 2015",
+  "signed": "2015-06-02",
+  "industries": [
+   "telecom",
+   "tech"
+  ]
+ },
+ {
+  "id": "114-s-808",
+  "congress": 114,
+  "type": "s",
+  "number": "808",
+  "identifier": "S. 808 (114th)",
+  "law": "114-110",
+  "title": "Surface Transportation Board Reauthorization Act of 2015",
+  "signed": "2015-12-18",
+  "industries": [
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "114-hr-2250",
+  "congress": 114,
+  "type": "hr",
+  "number": "2250",
+  "identifier": "H.R. 2250 (114th)",
+  "law": "114-96",
+  "title": "Further Continuing Appropriations Act, 2016",
+  "signed": "2015-12-11",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "114-hr-1191",
+  "congress": 114,
+  "type": "hr",
+  "number": "1191",
+  "identifier": "H.R. 1191 (114th)",
+  "law": "114-17",
+  "title": "Iran Nuclear Agreement Review Act of 2015",
+  "signed": "2015-05-22",
+  "industries": [
+   "oil_gas"
+  ]
+ },
+ {
+  "id": "114-hr-22",
+  "congress": 114,
+  "type": "hr",
+  "number": "22",
+  "identifier": "H.R. 22 (114th)",
+  "law": "114-94",
+  "title": "FAST Act",
+  "signed": "2015-12-04",
+  "industries": [
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "114-hr-5883",
+  "congress": 114,
+  "type": "hr",
+  "number": "5883",
+  "identifier": "H.R. 5883 (114th)",
+  "law": "114-237",
+  "title": "Clarification of Treatment of Electronic Sales of Livestock Act of 2016",
+  "signed": "2016-10-07",
+  "industries": [
+   "agriculture"
+  ]
+ },
+ {
+  "id": "114-hr-757",
+  "congress": 114,
+  "type": "hr",
+  "number": "757",
+  "identifier": "H.R. 757 (114th)",
+  "law": "114-122",
+  "title": "North Korea Sanctions and Policy Enhancement Act of 2016",
+  "signed": "2016-02-18",
+  "industries": [
+   "trade"
+  ]
+ },
+ {
+  "id": "114-s-2152",
+  "congress": 114,
+  "type": "s",
+  "number": "2152",
+  "identifier": "S. 2152 (114th)",
+  "law": "114-121",
+  "title": "Electrify Africa Act of 2015",
+  "signed": "2016-02-08",
+  "industries": [
+   "utilities"
+  ]
+ },
+ {
+  "id": "114-hr-5325",
+  "congress": 114,
+  "type": "hr",
+  "number": "5325",
+  "identifier": "H.R. 5325 (114th)",
+  "law": "114-223",
+  "title": "Continuing Appropriations and Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2017, and Zika Response and Preparedness Act",
+  "signed": "2016-09-29",
+  "industries": [
+   "defense",
+   "healthcare"
+  ]
+ },
+ {
+  "id": "114-hr-3700",
+  "congress": 114,
+  "type": "hr",
+  "number": "3700",
+  "identifier": "H.R. 3700 (114th)",
+  "law": "114-201",
+  "title": "Housing Opportunity Through Modernization Act of 2016",
+  "signed": "2016-07-29",
+  "industries": [
+   "housing"
+  ]
+ },
+ {
+  "id": "114-s-2328",
+  "congress": 114,
+  "type": "s",
+  "number": "2328",
+  "identifier": "S. 2328 (114th)",
+  "law": "114-187",
+  "title": "PROMESA",
+  "signed": "2016-06-30",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "114-s-2276",
+  "congress": 114,
+  "type": "s",
+  "number": "2276",
+  "identifier": "S. 2276 (114th)",
+  "law": "114-183",
+  "title": "PIPES Act of 2016",
+  "signed": "2016-06-22",
+  "industries": [
+   "oil_gas",
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "114-hr-4923",
+  "congress": 114,
+  "type": "hr",
+  "number": "4923",
+  "identifier": "H.R. 4923 (114th)",
+  "law": "114-159",
+  "title": "American Manufacturing Competitiveness Act of 2016",
+  "signed": "2016-05-20",
+  "industries": [
+   "trade",
+   "tech"
+  ]
+ },
+ {
+  "id": "114-s-1890",
+  "congress": 114,
+  "type": "s",
+  "number": "1890",
+  "identifier": "S. 1890 (114th)",
+  "law": "114-153",
+  "title": "Defend Trade Secrets Act of 2016",
+  "signed": "2016-05-11",
+  "industries": [
+   "tech"
+  ]
+ },
+ {
+  "id": "114-s-2512",
+  "congress": 114,
+  "type": "s",
+  "number": "2512",
+  "identifier": "S. 2512 (114th)",
+  "law": "114-146",
+  "title": "Adding Zika Virus to the FDA Priority Review Voucher Program Act",
+  "signed": "2016-04-19",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "114-s-483",
+  "congress": 114,
+  "type": "s",
+  "number": "483",
+  "identifier": "S. 483 (114th)",
+  "law": "114-145",
+  "title": "Ensuring Patient Access and Effective Drug Enforcement Act of 2016",
+  "signed": "2016-04-19",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "114-s-3084",
+  "congress": 114,
+  "type": "s",
+  "number": "3084",
+  "identifier": "S. 3084 (114th)",
+  "law": "114-329",
+  "title": "American Innovation and Competitiveness Act",
+  "signed": "2017-01-06",
+  "industries": [
+   "tech",
+   "semiconductors"
+  ]
+ },
+ {
+  "id": "114-hr-4188",
+  "congress": 114,
+  "type": "hr",
+  "number": "4188",
+  "identifier": "H.R. 4188 (114th)",
+  "law": "114-120",
+  "title": "Coast Guard Authorization Act of 2015",
+  "signed": "2016-02-08",
+  "industries": [
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "114-s-2943",
+  "congress": 114,
+  "type": "s",
+  "number": "2943",
+  "identifier": "S. 2943 (114th)",
+  "law": "114-328",
+  "title": "National Defense Authorization Act for Fiscal Year 2017",
+  "signed": "2016-12-23",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "114-s-612",
+  "congress": 114,
+  "type": "s",
+  "number": "612",
+  "identifier": "S. 612 (114th)",
+  "law": "114-322",
+  "title": "WIIN Act",
+  "signed": "2016-12-16",
+  "industries": [
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "114-hr-875",
+  "congress": 114,
+  "type": "hr",
+  "number": "875",
+  "identifier": "H.R. 875 (114th)",
+  "law": "114-279",
+  "title": "Cross-Border Trade Enhancement Act of 2016",
+  "signed": "2016-12-16",
+  "industries": [
+   "trade"
+  ]
+ },
+ {
+  "id": "114-hr-6297",
+  "congress": 114,
+  "type": "hr",
+  "number": "6297",
+  "identifier": "H.R. 6297 (114th)",
+  "law": "114-277",
+  "title": "Iran Sanctions Extension Act",
+  "signed": "2016-12-15",
+  "industries": [
+   "trade",
+   "oil_gas"
+  ]
+ },
+ {
+  "id": "114-hr-5111",
+  "congress": 114,
+  "type": "hr",
+  "number": "5111",
+  "identifier": "H.R. 5111 (114th)",
+  "law": "114-258",
+  "title": "Consumer Review Fairness Act of 2016",
+  "signed": "2016-12-14",
+  "industries": [
+   "tech"
+  ]
+ },
+ {
+  "id": "114-hr-644",
+  "congress": 114,
+  "type": "hr",
+  "number": "644",
+  "identifier": "H.R. 644 (114th)",
+  "law": "114-125",
+  "title": "Trade Facilitation and Trade Enforcement Act of 2015",
+  "signed": "2016-02-24",
+  "industries": [
+   "trade"
+  ]
+ },
+ {
+  "id": "114-hr-34",
+  "congress": 114,
+  "type": "hr",
+  "number": "34",
+  "identifier": "H.R. 34 (114th)",
+  "law": "114-255",
+  "title": "21st Century Cures Act",
+  "signed": "2016-12-13",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "115-hjres-41",
+  "congress": 115,
+  "type": "hjres",
+  "number": "41",
+  "identifier": "H.J.Res. 41 (115th)",
+  "law": "115-4",
+  "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of a rule submitted by the Securities and Exchange Commission relating to \"Disclosure of Payments by Resource Extraction Issuers\".",
+  "signed": "2017-02-14",
+  "industries": [
+   "oil_gas"
+  ]
+ },
+ {
+  "id": "115-hr-3364",
+  "congress": 115,
+  "type": "hr",
+  "number": "3364",
+  "identifier": "H.R. 3364 (115th)",
+  "law": "115-44",
+  "title": "Countering America's Adversaries Through Sanctions Act",
+  "signed": "2017-08-02",
+  "industries": [
+   "trade",
+   "oil_gas"
+  ]
+ },
+ {
+  "id": "115-hr-1238",
+  "congress": 115,
+  "type": "hr",
+  "number": "1238",
+  "identifier": "H.R. 1238 (115th)",
+  "law": "115-43",
+  "title": "Securing our Agriculture and Food Act",
+  "signed": "2017-06-30",
+  "industries": [
+   "agriculture"
+  ]
+ },
+ {
+  "id": "115-sjres-34",
+  "congress": 115,
+  "type": "sjres",
+  "number": "34",
+  "identifier": "S.J.Res. 34 (115th)",
+  "law": "115-22",
+  "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\".",
+  "signed": "2017-04-03",
+  "industries": [
+   "telecom",
+   "tech"
+  ]
+ },
+ {
+  "id": "115-hjres-37",
+  "congress": 115,
+  "type": "hjres",
+  "number": "37",
+  "identifier": "H.J.Res. 37 (115th)",
+  "law": "115-11",
+  "title": "Disapproving the rule submitted by the Department of Defense, the General Services Administration, and the National Aeronautics and Space Administration relating to the Federal Acquisition Regulation.",
+  "signed": "2017-03-27",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "115-hr-1",
+  "congress": 115,
+  "type": "hr",
+  "number": "1",
+  "identifier": "H.R. 1 (115th)",
+  "law": "115-97",
+  "title": "An act to provide for reconciliation pursuant to titles II and V of the concurrent resolution on the budget for fiscal year 2018.",
+  "signed": "2017-12-22",
+  "industries": [
+   "banking",
+   "housing",
+   "healthcare",
+   "oil_gas",
+   "renewables",
+   "tech"
+  ]
+ },
+ {
+  "id": "115-hr-4374",
+  "congress": 115,
+  "type": "hr",
+  "number": "4374",
+  "identifier": "H.R. 4374 (115th)",
+  "law": "115-92",
+  "title": "To amend the Federal Food, Drug, and Cosmetic Act to authorize additional emergency uses for medical products to reduce deaths and severity of injuries caused by agents of war, and for other purposes.",
+  "signed": "2017-12-12",
+  "industries": [
+   "healthcare",
+   "defense"
+  ]
+ },
+ {
+  "id": "115-hr-2810",
+  "congress": 115,
+  "type": "hr",
+  "number": "2810",
+  "identifier": "H.R. 2810 (115th)",
+  "law": "115-91",
+  "title": "National Defense Authorization Act for Fiscal Year 2018",
+  "signed": "2017-12-12",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "115-hr-304",
+  "congress": 115,
+  "type": "hr",
+  "number": "304",
+  "identifier": "H.R. 304 (115th)",
+  "law": "115-83",
+  "title": "Protecting Patient Access to Emergency Medications Act of 2017",
+  "signed": "2017-11-17",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "115-hjres-111",
+  "congress": 115,
+  "type": "hjres",
+  "number": "111",
+  "identifier": "H.J.Res. 111 (115th)",
+  "law": "115-74",
+  "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by Bureau of Consumer Financial Protection relating to \"Arbitration Agreements\".",
+  "signed": "2017-11-01",
+  "industries": [
+   "banking",
+   "tech"
+  ]
+ },
+ {
+  "id": "115-hr-3110",
+  "congress": 115,
+  "type": "hr",
+  "number": "3110",
+  "identifier": "H.R. 3110 (115th)",
+  "law": "115-61",
+  "title": "Financial Stability Oversight Council Insurance Member Continuity Act",
+  "signed": "2017-09-27",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "115-hr-2430",
+  "congress": 115,
+  "type": "hr",
+  "number": "2430",
+  "identifier": "H.R. 2430 (115th)",
+  "law": "115-52",
+  "title": "FDA Reauthorization Act of 2017",
+  "signed": "2017-08-18",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "115-hjres-38",
+  "congress": 115,
+  "type": "hjres",
+  "number": "38",
+  "identifier": "H.J.Res. 38 (115th)",
+  "law": "115-5",
+  "title": "Disapproving the rule submitted by the Department of the Interior known as the Stream Protection Rule.",
+  "signed": "2017-02-16",
+  "industries": [
+   "oil_gas",
+   "utilities"
+  ]
+ },
+ {
+  "id": "115-hr-1892",
+  "congress": 115,
+  "type": "hr",
+  "number": "1892",
+  "identifier": "H.R. 1892 (115th)",
+  "law": "115-123",
+  "title": "Bipartisan Budget Act of 2018",
+  "signed": "2018-02-09",
+  "industries": [
+   "defense",
+   "healthcare"
+  ]
+ },
+ {
+  "id": "115-s-512",
+  "congress": 115,
+  "type": "s",
+  "number": "512",
+  "identifier": "S. 512 (115th)",
+  "law": "115-439",
+  "title": "Nuclear Energy Innovation and Modernization Act",
+  "signed": "2019-01-14",
+  "industries": [
+   "utilities"
+  ]
+ },
+ {
+  "id": "115-hr-7279",
+  "congress": 115,
+  "type": "hr",
+  "number": "7279",
+  "identifier": "H.R. 7279 (115th)",
+  "law": "115-436",
+  "title": "Water Infrastructure Improvement Act",
+  "signed": "2019-01-14",
+  "industries": [
+   "infrastructure",
+   "utilities"
+  ]
+ },
+ {
+  "id": "115-s-2765",
+  "congress": 115,
+  "type": "s",
+  "number": "2765",
+  "identifier": "S. 2765 (115th)",
+  "law": "115-417",
+  "title": "RBIC Advisers Relief Act of 2018",
+  "signed": "2019-01-03",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "115-s-3628",
+  "congress": 115,
+  "type": "s",
+  "number": "3628",
+  "identifier": "S. 3628 (115th)",
+  "law": "115-396",
+  "title": "National Flood Insurance Program Extension Act",
+  "signed": "2018-12-31",
+  "industries": [
+   "housing",
+   "banking"
+  ]
+ },
+ {
+  "id": "115-hr-6347",
+  "congress": 115,
+  "type": "hr",
+  "number": "6347",
+  "identifier": "H.R. 6347 (115th)",
+  "law": "115-370",
+  "title": "7(a) Real Estate Appraisal Harmonization Act",
+  "signed": "2018-12-21",
+  "industries": [
+   "banking",
+   "housing"
+  ]
+ },
+ {
+  "id": "115-hr-6227",
+  "congress": 115,
+  "type": "hr",
+  "number": "6227",
+  "identifier": "H.R. 6227 (115th)",
+  "law": "115-368",
+  "title": "National Quantum Initiative Act",
+  "signed": "2018-12-21",
+  "industries": [
+   "tech",
+   "semiconductors"
+  ]
+ },
+ {
+  "id": "115-hr-1733",
+  "congress": 115,
+  "type": "hr",
+  "number": "1733",
+  "identifier": "H.R. 1733 (115th)",
+  "law": "115-345",
+  "title": "To direct the Secretary of Energy to review and update a report on the energy and environmental benefits of the re-refining of used lubricating oil.",
+  "signed": "2018-12-21",
+  "industries": [
+   "oil_gas"
+  ]
+ },
+ {
+  "id": "115-hr-2",
+  "congress": 115,
+  "type": "hr",
+  "number": "2",
+  "identifier": "H.R. 2 (115th)",
+  "law": "115-334",
+  "title": "Agriculture Improvement Act of 2018",
+  "signed": "2018-12-20",
+  "industries": [
+   "agriculture"
+  ]
+ },
+ {
+  "id": "115-hr-6651",
+  "congress": 115,
+  "type": "hr",
+  "number": "6651",
+  "identifier": "H.R. 6651 (115th)",
+  "law": "115-305",
+  "title": "PEPFAR Extension Act of 2018",
+  "signed": "2018-12-11",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "115-hr-7187",
+  "congress": 115,
+  "type": "hr",
+  "number": "7187",
+  "identifier": "H.R. 7187 (115th)",
+  "law": "115-281",
+  "title": "National Flood Insurance Program Further Extension Act of 2018",
+  "signed": "2018-12-01",
+  "industries": [
+   "housing",
+   "banking"
+  ]
+ },
+ {
+  "id": "115-hr-6",
+  "congress": 115,
+  "type": "hr",
+  "number": "6",
+  "identifier": "H.R. 6 (115th)",
+  "law": "115-271",
+  "title": "SUPPORT for Patients and Communities Act",
+  "signed": "2018-10-24",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "115-s-3021",
+  "congress": 115,
+  "type": "s",
+  "number": "3021",
+  "identifier": "S. 3021 (115th)",
+  "law": "115-270",
+  "title": "America's Water Infrastructure Act of 2018",
+  "signed": "2018-10-23",
+  "industries": [
+   "infrastructure",
+   "utilities"
+  ]
+ },
+ {
+  "id": "115-hr-1551",
+  "congress": 115,
+  "type": "hr",
+  "number": "1551",
+  "identifier": "H.R. 1551 (115th)",
+  "law": "115-264",
+  "title": "Orrin G. Hatch-Bob Goodlatte Music Modernization Act",
+  "signed": "2018-10-11",
+  "industries": [
+   "tech"
+  ]
+ },
+ {
+  "id": "115-s-2554",
+  "congress": 115,
+  "type": "s",
+  "number": "2554",
+  "identifier": "S. 2554 (115th)",
+  "law": "115-263",
+  "title": "Patient Right to Know Drug Prices Act",
+  "signed": "2018-10-10",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "115-s-2553",
+  "congress": 115,
+  "type": "s",
+  "number": "2553",
+  "identifier": "S. 2553 (115th)",
+  "law": "115-262",
+  "title": "Know the Lowest Price Act of 2018",
+  "signed": "2018-10-10",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "115-s-96",
+  "congress": 115,
+  "type": "s",
+  "number": "96",
+  "identifier": "S. 96 (115th)",
+  "law": "115-129",
+  "title": "Improving Rural Call Quality and Reliability Act of 2017",
+  "signed": "2018-02-26",
+  "industries": [
+   "telecom"
+  ]
+ },
+ {
+  "id": "115-hr-302",
+  "congress": 115,
+  "type": "hr",
+  "number": "302",
+  "identifier": "H.R. 302 (115th)",
+  "law": "115-254",
+  "title": "FAA Reauthorization Act of 2018",
+  "signed": "2018-10-05",
+  "industries": [
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "115-s-97",
+  "congress": 115,
+  "type": "s",
+  "number": "97",
+  "identifier": "S. 97 (115th)",
+  "law": "115-248",
+  "title": "Nuclear Energy Innovation Capabilities Act of 2017",
+  "signed": "2018-09-28",
+  "industries": [
+   "utilities"
+  ]
+ },
+ {
+  "id": "115-hr-1109",
+  "congress": 115,
+  "type": "hr",
+  "number": "1109",
+  "identifier": "H.R. 1109 (115th)",
+  "law": "115-247",
+  "title": "To amend section 203 of the Federal Power Act.",
+  "signed": "2018-09-28",
+  "industries": [
+   "utilities"
+  ]
+ },
+ {
+  "id": "115-hr-6157",
+  "congress": 115,
+  "type": "hr",
+  "number": "6157",
+  "identifier": "H.R. 6157 (115th)",
+  "law": "115-245",
+  "title": "Department of Defense and Labor, Health and Human Services, and Education Appropriations Act, 2019 and Continuing Appropriations Act, 2019",
+  "signed": "2018-09-28",
+  "industries": [
+   "defense",
+   "healthcare"
+  ]
+ },
+ {
+  "id": "115-hr-5895",
+  "congress": 115,
+  "type": "hr",
+  "number": "5895",
+  "identifier": "H.R. 5895 (115th)",
+  "law": "115-244",
+  "title": "Energy and Water, Legislative Branch, and Military Construction and Veterans Affairs Appropriations Act, 2019",
+  "signed": "2018-09-21",
+  "industries": [
+   "renewables",
+   "utilities"
+  ]
+ },
+ {
+  "id": "115-hr-4318",
+  "congress": 115,
+  "type": "hr",
+  "number": "4318",
+  "identifier": "H.R. 4318 (115th)",
+  "law": "115-239",
+  "title": "Miscellaneous Tariff Bill Act of 2018",
+  "signed": "2018-09-13",
+  "industries": [
+   "trade"
+  ]
+ },
+ {
+  "id": "115-hr-5515",
+  "congress": 115,
+  "type": "hr",
+  "number": "5515",
+  "identifier": "H.R. 5515 (115th)",
+  "law": "115-232",
+  "title": "John S. McCain National Defense Authorization Act for Fiscal Year 2019",
+  "signed": "2018-08-13",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "115-s-1182",
+  "congress": 115,
+  "type": "s",
+  "number": "1182",
+  "identifier": "S. 1182 (115th)",
+  "law": "115-225",
+  "title": "National Flood Insurance Program Extension Act of 2018",
+  "signed": "2018-07-31",
+  "industries": [
+   "housing"
+  ]
+ },
+ {
+  "id": "115-hr-4743",
+  "congress": 115,
+  "type": "hr",
+  "number": "4743",
+  "identifier": "H.R. 4743 (115th)",
+  "law": "115-189",
+  "title": "Small Business 7(a) Lending Oversight Reform Act of 2018",
+  "signed": "2018-06-21",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "115-s-2155",
+  "congress": 115,
+  "type": "s",
+  "number": "2155",
+  "identifier": "S. 2155 (115th)",
+  "law": "115-174",
+  "title": "Economic Growth, Regulatory Relief, and Consumer Protection Act",
+  "signed": "2018-05-24",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "115-sjres-57",
+  "congress": 115,
+  "type": "sjres",
+  "number": "57",
+  "identifier": "S.J.Res. 57 (115th)",
+  "law": "115-172",
+  "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by Bureau of Consumer Financial Protection relating to \"Indirect Auto Lending and Compliance with the Equal Credit Opportunity Act\".",
+  "signed": "2018-05-21",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "115-hr-3445",
+  "congress": 115,
+  "type": "hr",
+  "number": "3445",
+  "identifier": "H.R. 3445 (115th)",
+  "law": "115-167",
+  "title": "AGOA and MCA Modernization Act",
+  "signed": "2018-04-23",
+  "industries": [
+   "trade"
+  ]
+ },
+ {
+  "id": "115-hr-1625",
+  "congress": 115,
+  "type": "hr",
+  "number": "1625",
+  "identifier": "H.R. 1625 (115th)",
+  "law": "115-141",
+  "title": "Consolidated Appropriations Act, 2018",
+  "signed": "2018-03-23",
+  "industries": [
+   "defense",
+   "healthcare",
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "116-hr-5273",
+  "congress": 116,
+  "type": "hr",
+  "number": "5273",
+  "identifier": "H.R. 5273 (116th)",
+  "law": "116-299",
+  "title": "Securing America's Ports Act",
+  "signed": "2021-01-05",
+  "industries": [
+   "infrastructure",
+   "trade"
+  ]
+ },
+ {
+  "id": "116-s-4054",
+  "congress": 116,
+  "type": "s",
+  "number": "4054",
+  "identifier": "S. 4054 (116th)",
+  "law": "116-216",
+  "title": "United States Grain Standards Reauthorization Act of 2020",
+  "signed": "2020-12-16",
+  "industries": [
+   "agriculture"
+  ]
+ },
+ {
+  "id": "116-hr-1503",
+  "congress": 116,
+  "type": "hr",
+  "number": "1503",
+  "identifier": "H.R. 1503 (116th)",
+  "law": "116-290",
+  "title": "Orange Book Transparency Act of 2020",
+  "signed": "2021-01-05",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "116-hr-4998",
+  "congress": 116,
+  "type": "hr",
+  "number": "4998",
+  "identifier": "H.R. 4998 (116th)",
+  "law": "116-124",
+  "title": "Secure and Trusted Communications Networks Act of 2019",
+  "signed": "2020-03-12",
+  "industries": [
+   "telecom"
+  ]
+ },
+ {
+  "id": "116-hr-3055",
+  "congress": 116,
+  "type": "hr",
+  "number": "3055",
+  "identifier": "H.R. 3055 (116th)",
+  "law": "116-69",
+  "title": "Further Continuing Appropriations Act, 2020, and Further Health Extenders Act of 2019",
+  "signed": "2019-11-21",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "116-s-945",
+  "congress": 116,
+  "type": "s",
+  "number": "945",
+  "identifier": "S. 945 (116th)",
+  "law": "116-222",
+  "title": "Holding Foreign Companies Accountable Act",
+  "signed": "2020-12-18",
+  "industries": [
+   "tech"
+  ]
+ },
+ {
+  "id": "116-s-4116",
+  "congress": 116,
+  "type": "s",
+  "number": "4116",
+  "identifier": "S. 4116 (116th)",
+  "law": "116-147",
+  "title": "A bill to extend the authority for commitments for the paycheck protection program and separate amounts authorized for other loans under section 7(a) of the Small Business Act, and for other purposes.",
+  "signed": "2020-07-04",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "116-hr-1957",
+  "congress": 116,
+  "type": "hr",
+  "number": "1957",
+  "identifier": "H.R. 1957 (116th)",
+  "law": "116-152",
+  "title": "Great American Outdoors Act",
+  "signed": "2020-08-04",
+  "industries": [
+   "utilities",
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "116-hr-5430",
+  "congress": 116,
+  "type": "hr",
+  "number": "5430",
+  "identifier": "H.R. 5430 (116th)",
+  "law": "116-113",
+  "title": "United States-Mexico-Canada Agreement Implementation Act",
+  "signed": "2020-10-21",
+  "industries": [
+   "trade",
+   "agriculture"
+  ]
+ },
+ {
+  "id": "116-hr-748",
+  "congress": 116,
+  "type": "hr",
+  "number": "748",
+  "identifier": "H.R. 748 (116th)",
+  "law": "116-136",
+  "title": "CARES Act",
+  "signed": "2020-07-23",
+  "industries": [
+   "banking",
+   "healthcare",
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "116-hr-6074",
+  "congress": 116,
+  "type": "hr",
+  "number": "6074",
+  "identifier": "H.R. 6074 (116th)",
+  "law": "116-123",
+  "title": "Coronavirus Preparedness and Response Supplemental Appropriations Act, 2020",
+  "signed": "2020-03-06",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "116-hr-2157",
+  "congress": 116,
+  "type": "hr",
+  "number": "2157",
+  "identifier": "H.R. 2157 (116th)",
+  "law": "116-20",
+  "title": "Additional Supplemental Appropriations for Disaster Relief Act, 2019",
+  "signed": "2019-06-06",
+  "industries": [
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "116-s-1790",
+  "congress": 116,
+  "type": "s",
+  "number": "1790",
+  "identifier": "S. 1790 (116th)",
+  "law": "116-92",
+  "title": "National Defense Authorization Act \r\nfor Fiscal Year 2020",
+  "signed": "2019-12-20",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "116-hr-1158",
+  "congress": 116,
+  "type": "hr",
+  "number": "1158",
+  "identifier": "H.R. 1158 (116th)",
+  "law": "116-93",
+  "title": "Consolidated Appropriations Act, 2020",
+  "signed": "2019-12-20",
+  "industries": [
+   "defense",
+   "healthcare"
+  ]
+ },
+ {
+  "id": "116-hr-1865",
+  "congress": 116,
+  "type": "hr",
+  "number": "1865",
+  "identifier": "H.R. 1865 (116th)",
+  "law": "116-94",
+  "title": "Further Consolidated Appropriations Act, 2020",
+  "signed": "2019-12-20",
+  "industries": [
+   "defense",
+   "healthcare"
+  ]
+ },
+ {
+  "id": "116-hr-4378",
+  "congress": 116,
+  "type": "hr",
+  "number": "4378",
+  "identifier": "H.R. 4378 (116th)",
+  "law": "116-59",
+  "title": "Continuing Appropriations Act, 2020, and Health Extenders Act of 2019",
+  "signed": "2019-09-27",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "116-hr-6395",
+  "congress": 116,
+  "type": "hr",
+  "number": "6395",
+  "identifier": "H.R. 6395 (116th)",
+  "law": "116-283",
+  "title": "William M. (Mac) Thornberry National \r\nDefense Authorization Act for Fiscal Year 2021",
+  "signed": "2021-01-02",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "116-hjres-31",
+  "congress": 116,
+  "type": "hjres",
+  "number": "31",
+  "identifier": "H.J.Res. 31 (116th)",
+  "law": "116-6",
+  "title": "Consolidated Appropriations Act, 2019",
+  "signed": "2019-02-15",
+  "industries": [
+   "defense",
+   "healthcare"
+  ]
+ },
+ {
+  "id": "116-hr-133",
+  "congress": 116,
+  "type": "hr",
+  "number": "133",
+  "identifier": "H.R. 133 (116th)",
+  "law": "116-260",
+  "title": "Consolidated Appropriations Act, 2021",
+  "signed": "2020-12-27",
+  "industries": [
+   "defense",
+   "healthcare"
+  ]
+ },
+ {
+  "id": "116-hr-266",
+  "congress": 116,
+  "type": "hr",
+  "number": "266",
+  "identifier": "H.R. 266 (116th)",
+  "law": "116-139",
+  "title": "Paycheck Protection Program and Health Care Enhancement Act",
+  "signed": "2020-04-24",
+  "industries": [
+   "banking",
+   "healthcare"
+  ]
+ },
+ {
+  "id": "116-s-893",
+  "congress": 116,
+  "type": "s",
+  "number": "893",
+  "identifier": "S. 893 (116th)",
+  "law": "116-129",
+  "title": "Secure 5G and Beyond Act of 2020",
+  "signed": "2020-03-23",
+  "industries": [
+   "telecom"
+  ]
+ },
+ {
+  "id": "116-hr-6201",
+  "congress": 116,
+  "type": "hr",
+  "number": "6201",
+  "identifier": "H.R. 6201 (116th)",
+  "law": "116-127",
+  "title": "Families First Coronavirus Response Act",
+  "signed": "2020-03-19",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "116-hr-3401",
+  "congress": 116,
+  "type": "hr",
+  "number": "3401",
+  "identifier": "H.R. 3401 (116th)",
+  "law": "116-26",
+  "title": "Emergency Supplemental Appropriations for Humanitarian Assistance and Security at the Southern Border Act, 2019",
+  "signed": "2019-07-01",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "116-hr-3877",
+  "congress": 116,
+  "type": "hr",
+  "number": "3877",
+  "identifier": "H.R. 3877 (116th)",
+  "law": "116-37",
+  "title": "Bipartisan Budget Act of 2019",
+  "signed": "2019-08-02",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "116-hr-7010",
+  "congress": 116,
+  "type": "hr",
+  "number": "7010",
+  "identifier": "H.R. 7010 (116th)",
+  "law": "116-142",
+  "title": "Paycheck Protection Program Flexibility Act of 2020",
+  "signed": "2020-06-05",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "116-s-1822",
+  "congress": 116,
+  "type": "s",
+  "number": "1822",
+  "identifier": "S. 1822 (116th)",
+  "law": "116-130",
+  "title": "Broadband DATA Act",
+  "signed": "2020-03-23",
+  "industries": [
+   "telecom"
+  ]
+ },
+ {
+  "id": "116-s-881",
+  "congress": 116,
+  "type": "s",
+  "number": "881",
+  "identifier": "S. 881 (116th)",
+  "law": "116-181",
+  "title": "PROSWIFT Act",
+  "signed": "2020-10-21",
+  "industries": [
+   "telecom"
+  ]
+ },
+ {
+  "id": "116-hr-991",
+  "congress": 116,
+  "type": "hr",
+  "number": "991",
+  "identifier": "H.R. 991 (116th)",
+  "law": "116-164",
+  "title": "Extension of the Caribbean Basin Economic Recovery Act",
+  "signed": "2020-10-10",
+  "industries": [
+   "trade"
+  ]
+ },
+ {
+  "id": "116-s-2107",
+  "congress": 116,
+  "type": "s",
+  "number": "2107",
+  "identifier": "S. 2107 (116th)",
+  "law": "116-122",
+  "title": "Protecting America's Food and Agriculture Act of 2019",
+  "signed": "2020-03-03",
+  "industries": [
+   "agriculture"
+  ]
+ },
+ {
+  "id": "116-s-1749",
+  "congress": 116,
+  "type": "s",
+  "number": "1749",
+  "identifier": "S. 1749 (116th)",
+  "law": "116-33",
+  "title": "Protecting Affordable Mortgages for Veterans Act of 2019",
+  "signed": "2019-07-25",
+  "industries": [
+   "housing",
+   "banking"
+  ]
+ },
+ {
+  "id": "116-s-151",
+  "congress": 116,
+  "type": "s",
+  "number": "151",
+  "identifier": "S. 151 (116th)",
+  "law": "116-105",
+  "title": "Pallone-Thune TRACED Act",
+  "signed": "2019-12-30",
+  "industries": [
+   "telecom"
+  ]
+ },
+ {
+  "id": "116-hr-2336",
+  "congress": 116,
+  "type": "hr",
+  "number": "2336",
+  "identifier": "H.R. 2336 (116th)",
+  "law": "116-51",
+  "title": "Family Farmer Relief Act of 2019",
+  "signed": "2019-08-23",
+  "industries": [
+   "agriculture",
+   "banking"
+  ]
+ },
+ {
+  "id": "116-hr-1668",
+  "congress": 116,
+  "type": "hr",
+  "number": "1668",
+  "identifier": "H.R. 1668 (116th)",
+  "law": "116-207",
+  "title": "IoT Cybersecurity Improvement Act of 2020",
+  "signed": "2020-12-04",
+  "industries": [
+   "tech"
+  ]
+ },
+ {
+  "id": "116-hr-1418",
+  "congress": 116,
+  "type": "hr",
+  "number": "1418",
+  "identifier": "H.R. 1418 (116th)",
+  "law": "116-327",
+  "title": "Competitive Health Insurance Reform Act of 2020",
+  "signed": "2021-01-13",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "116-hr-831",
+  "congress": 116,
+  "type": "hr",
+  "number": "831",
+  "identifier": "H.R. 831 (116th)",
+  "law": "116-57",
+  "title": "Reviving America's Scenic Byways Act of 2019",
+  "signed": "2019-09-22",
+  "industries": [
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "117-s-516",
+  "congress": 117,
+  "type": "s",
+  "number": "516",
+  "identifier": "S. 516 (117th)",
+  "law": "117-203",
+  "title": "Advanced Air Mobility Coordination and Leadership Act",
+  "signed": "2022-10-17",
+  "industries": [
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "117-s-164",
+  "congress": 117,
+  "type": "s",
+  "number": "164",
+  "identifier": "S. 164 (117th)",
+  "law": "117-8",
+  "title": "Advancing Education on Biosimilars Act of 2021",
+  "signed": "2021-04-23",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "117-hr-7352",
+  "congress": 117,
+  "type": "hr",
+  "number": "7352",
+  "identifier": "H.R. 7352 (117th)",
+  "law": "117-166",
+  "title": "PPP and Bank Fraud Enforcement Harmonization Act of 2022",
+  "signed": "2022-08-05",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "117-hr-7334",
+  "congress": 117,
+  "type": "hr",
+  "number": "7334",
+  "identifier": "H.R. 7334 (117th)",
+  "law": "117-165",
+  "title": "COVID-19 EIDL Fraud Statute of Limitations Act of 2022",
+  "signed": "2022-08-05",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "117-s-3580",
+  "congress": 117,
+  "type": "s",
+  "number": "3580",
+  "identifier": "S. 3580 (117th)",
+  "law": "117-146",
+  "title": "Ocean Shipping Reform Act of 2022",
+  "signed": "2022-06-16",
+  "industries": [
+   "trade"
+  ]
+ },
+ {
+  "id": "117-s-1294",
+  "congress": 117,
+  "type": "s",
+  "number": "1294",
+  "identifier": "S. 1294 (117th)",
+  "law": "117-336",
+  "title": "Protecting American Intellectual Property Act of 2022",
+  "signed": "2023-01-05",
+  "industries": [
+   "trade",
+   "tech"
+  ]
+ },
+ {
+  "id": "117-s-5329",
+  "congress": 117,
+  "type": "s",
+  "number": "5329",
+  "identifier": "S. 5329 (117th)",
+  "law": "117-362",
+  "title": "A bill to amend the Bill Emerson Good Samaritan Food Donation Act to improve the program, and for other purposes.",
+  "signed": "2023-01-05",
+  "industries": [
+   "agriculture"
+  ]
+ },
+ {
+  "id": "117-hr-6833",
+  "congress": 117,
+  "type": "hr",
+  "number": "6833",
+  "identifier": "H.R. 6833 (117th)",
+  "law": "117-180",
+  "title": "Continuing Appropriations and Ukraine Supplemental Appropriations Act, 2023",
+  "signed": "2022-09-30",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "117-hr-6899",
+  "congress": 117,
+  "type": "hr",
+  "number": "6899",
+  "identifier": "H.R. 6899 (117th)",
+  "law": "117-185",
+  "title": "Russia and Belarus SDR Exchange Prohibition Act of 2022",
+  "signed": "2022-10-04",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "117-hr-4346",
+  "congress": 117,
+  "type": "hr",
+  "number": "4346",
+  "identifier": "H.R. 4346 (117th)",
+  "law": "117-167",
+  "title": "CHIPS and Science Act",
+  "signed": "2022-08-09",
+  "industries": [
+   "semiconductors",
+   "tech"
+  ]
+ },
+ {
+  "id": "117-s-5168",
+  "congress": 117,
+  "type": "s",
+  "number": "5168",
+  "identifier": "S. 5168 (117th)",
+  "law": "117-360",
+  "title": "Energy Security and Lightering Independence Act of 2022",
+  "signed": "2023-01-05",
+  "industries": [
+   "oil_gas",
+   "trade"
+  ]
+ },
+ {
+  "id": "117-hr-8454",
+  "congress": 117,
+  "type": "hr",
+  "number": "8454",
+  "identifier": "H.R. 8454 (117th)",
+  "law": "117-215",
+  "title": "Medical Marijuana and Cannabidiol Research Expansion Act",
+  "signed": "2022-12-02",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "117-hr-5376",
+  "congress": 117,
+  "type": "hr",
+  "number": "5376",
+  "identifier": "H.R. 5376 (117th)",
+  "law": "117-169",
+  "title": "An act to provide for reconciliation pursuant to title II of S. Con. Res. 14.",
+  "signed": "2022-08-16",
+  "industries": [
+   "renewables",
+   "ev",
+   "utilities",
+   "healthcare"
+  ]
+ },
+ {
+  "id": "117-hr-7776",
+  "congress": 117,
+  "type": "hr",
+  "number": "7776",
+  "identifier": "H.R. 7776 (117th)",
+  "law": "117-263",
+  "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
+  "signed": "2022-12-23",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "117-s-2089",
+  "congress": 117,
+  "type": "s",
+  "number": "2089",
+  "identifier": "S. 2089 (117th)",
+  "law": "117-158",
+  "title": "Keep Kids Fed Act of 2022",
+  "signed": "2022-06-25",
+  "industries": [
+   "agriculture"
+  ]
+ },
+ {
+  "id": "117-hr-2617",
+  "congress": 117,
+  "type": "hr",
+  "number": "2617",
+  "identifier": "H.R. 2617 (117th)",
+  "law": "117-328",
+  "title": "Consolidated Appropriations Act, 2023",
+  "signed": "2022-12-29",
+  "industries": [
+   "defense",
+   "healthcare"
+  ]
+ },
+ {
+  "id": "117-s-1541",
+  "congress": 117,
+  "type": "s",
+  "number": "1541",
+  "identifier": "S. 1541 (117th)",
+  "law": "117-338",
+  "title": "Martha Wright-Reed Just and Reasonable Communications Act of 2022",
+  "signed": "2023-01-05",
+  "industries": [
+   "telecom"
+  ]
+ },
+ {
+  "id": "117-s-3405",
+  "congress": 117,
+  "type": "s",
+  "number": "3405",
+  "identifier": "S. 3405 (117th)",
+  "law": "117-344",
+  "title": "Low Power Protection Act",
+  "signed": "2023-01-05",
+  "industries": [
+   "telecom"
+  ]
+ },
+ {
+  "id": "117-hr-7735",
+  "congress": 117,
+  "type": "hr",
+  "number": "7735",
+  "identifier": "H.R. 7735 (117th)",
+  "law": "117-308",
+  "title": "Improving Access to the VA Home Loan Benefit Act of 2022",
+  "signed": "2022-12-27",
+  "industries": [
+   "housing",
+   "banking"
+  ]
+ },
+ {
+  "id": "117-hr-7535",
+  "congress": 117,
+  "type": "hr",
+  "number": "7535",
+  "identifier": "H.R. 7535 (117th)",
+  "law": "117-260",
+  "title": "Quantum Computing Cybersecurity Preparedness Act",
+  "signed": "2022-12-21",
+  "industries": [
+   "tech",
+   "semiconductors"
+  ]
+ },
+ {
+  "id": "117-s-2551",
+  "congress": 117,
+  "type": "s",
+  "number": "2551",
+  "identifier": "S. 2551 (117th)",
+  "law": "117-207",
+  "title": "AI Training Act",
+  "signed": "2022-10-17",
+  "industries": [
+   "tech"
+  ]
+ },
+ {
+  "id": "117-hr-8982",
+  "congress": 117,
+  "type": "hr",
+  "number": "8982",
+  "identifier": "H.R. 8982 (117th)",
+  "law": "117-192",
+  "title": "Bulk Infant Formula to Retail Shelves Act",
+  "signed": "2022-10-10",
+  "industries": [
+   "healthcare",
+   "agriculture"
+  ]
+ },
+ {
+  "id": "117-hr-7791",
+  "congress": 117,
+  "type": "hr",
+  "number": "7791",
+  "identifier": "H.R. 7791 (117th)",
+  "law": "117-129",
+  "title": "Access to Baby Formula Act of 2022",
+  "signed": "2022-05-21",
+  "industries": [
+   "healthcare",
+   "agriculture"
+  ]
+ },
+ {
+  "id": "117-hr-7691",
+  "congress": 117,
+  "type": "hr",
+  "number": "7691",
+  "identifier": "H.R. 7691 (117th)",
+  "law": "117-128",
+  "title": "Additional Ukraine Supplemental Appropriations Act, 2022",
+  "signed": "2022-05-21",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "117-s-610",
+  "congress": 117,
+  "type": "s",
+  "number": "610",
+  "identifier": "S. 610 (117th)",
+  "law": "117-71",
+  "title": "Protecting Medicare and American Farmers from Sequester Cuts Act",
+  "signed": "2021-12-10",
+  "industries": [
+   "healthcare",
+   "agriculture"
+  ]
+ },
+ {
+  "id": "117-hr-6256",
+  "congress": 117,
+  "type": "hr",
+  "number": "6256",
+  "identifier": "H.R. 6256 (117th)",
+  "law": "117-78",
+  "title": "To ensure that goods made with forced labor in the Xinjiang Uyghur Autonomous Region of the People's Republic of China do not enter the United States market, and for other purposes.",
+  "signed": "2021-12-23",
+  "industries": [
+   "trade",
+   "tech",
+   "agriculture"
+  ]
+ },
+ {
+  "id": "117-s-1605",
+  "congress": 117,
+  "type": "s",
+  "number": "1605",
+  "identifier": "S. 1605 (117th)",
+  "law": "117-81",
+  "title": "National Defense Authorization Act for Fiscal Year 2022",
+  "signed": "2021-12-27",
+  "industries": [
+   "defense",
+   "tech",
+   "semiconductors"
+  ]
+ },
+ {
+  "id": "117-hr-1319",
+  "congress": 117,
+  "type": "hr",
+  "number": "1319",
+  "identifier": "H.R. 1319 (117th)",
+  "law": "117-2",
+  "title": "American Rescue Plan Act of 2021",
+  "signed": "2021-03-11",
+  "industries": [
+   "healthcare",
+   "banking",
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "117-hr-3237",
+  "congress": 117,
+  "type": "hr",
+  "number": "3237",
+  "identifier": "H.R. 3237 (117th)",
+  "law": "117-31",
+  "title": "Emergency Security Supplemental Appropriations Act, 2021",
+  "signed": "2021-07-30",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "117-hr-3684",
+  "congress": 117,
+  "type": "hr",
+  "number": "3684",
+  "identifier": "H.R. 3684 (117th)",
+  "law": "117-58",
+  "title": "Infrastructure Investment and Jobs Act",
+  "signed": "2022-08-04",
+  "industries": [
+   "infrastructure",
+   "ev",
+   "utilities",
+   "telecom",
+   "renewables"
+  ]
+ },
+ {
+  "id": "117-hr-2471",
+  "congress": 117,
+  "type": "hr",
+  "number": "2471",
+  "identifier": "H.R. 2471 (117th)",
+  "law": "117-103",
+  "title": "Consolidated Appropriations Act, 2022",
+  "signed": "2022-03-15",
+  "industries": [
+   "healthcare",
+   "defense"
+  ]
+ },
+ {
+  "id": "117-hr-1799",
+  "congress": 117,
+  "type": "hr",
+  "number": "1799",
+  "identifier": "H.R. 1799 (117th)",
+  "law": "117-6",
+  "title": "PPP Extension Act of 2021",
+  "signed": "2021-03-30",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "117-hr-6968",
+  "congress": 117,
+  "type": "hr",
+  "number": "6968",
+  "identifier": "H.R. 6968 (117th)",
+  "law": "117-109",
+  "title": "Ending Importation of Russian Oil Act",
+  "signed": "2022-04-08",
+  "industries": [
+   "oil_gas",
+   "trade"
+  ]
+ },
+ {
+  "id": "117-hr-7108",
+  "congress": 117,
+  "type": "hr",
+  "number": "7108",
+  "identifier": "H.R. 7108 (117th)",
+  "law": "117-110",
+  "title": "Suspending Normal Trade Relations with Russia and Belarus Act",
+  "signed": "2022-04-08",
+  "industries": [
+   "trade",
+   "agriculture",
+   "defense"
+  ]
+ },
+ {
+  "id": "117-sjres-14",
+  "congress": 117,
+  "type": "sjres",
+  "number": "14",
+  "identifier": "S.J.Res. 14 (117th)",
+  "law": "117-23",
+  "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Oil and Natural Gas Sector: Emission Standards for New, Reconstructed, and Modified Sources Review\".",
+  "signed": "2021-06-30",
+  "industries": [
+   "oil_gas"
+  ]
+ },
+ {
+  "id": "117-hr-3537",
+  "congress": 117,
+  "type": "hr",
+  "number": "3537",
+  "identifier": "H.R. 3537 (117th)",
+  "law": "117-79",
+  "title": "Accelerating Access to Critical Therapies for ALS Act",
+  "signed": "2021-12-23",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "117-s-415",
+  "congress": 117,
+  "type": "s",
+  "number": "415",
+  "identifier": "S. 415 (117th)",
+  "law": "117-9",
+  "title": "A bill to amend the Federal Food, Drug, and Cosmetic Act with respect to the scope of new chemical exclusivity.",
+  "signed": "2021-04-23",
+  "industries": [
+   "healthcare"
+  ]
+ },
+ {
+  "id": "117-sjres-15",
+  "congress": 117,
+  "type": "sjres",
+  "number": "15",
+  "identifier": "S.J.Res. 15 (117th)",
+  "law": "117-24",
+  "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of the Comptroller of Currency relating to \"National Banks and Federal Savings Associations as Lenders\".",
+  "signed": "2021-06-30",
+  "industries": [
+   "banking"
+  ]
+ },
+ {
+  "id": "118-hr-5009",
+  "congress": 118,
+  "type": "hr",
+  "number": "5009",
+  "identifier": "H.R. 5009 (118th)",
+  "law": "118-159",
+  "title": "Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025",
+  "signed": "2024-12-23",
+  "industries": [
+   "defense",
+   "tech",
+   "semiconductors"
+  ]
+ },
+ {
+  "id": "118-hr-2468",
+  "congress": 118,
+  "type": "hr",
+  "number": "2468",
+  "identifier": "H.R. 2468 (118th)",
+  "law": "118-164",
+  "title": "Mountain View Corridor Completion Act",
+  "signed": "2024-12-23",
+  "industries": [
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "118-hr-1607",
+  "congress": 118,
+  "type": "hr",
+  "number": "1607",
+  "identifier": "H.R. 1607 (118th)",
+  "law": "118-162",
+  "title": "To clarify jurisdiction with respect to certain Bureau of Reclamation pumped storage development, and for other purposes.",
+  "signed": "2024-12-23",
+  "industries": [
+   "utilities",
+   "renewables"
+  ]
+ },
+ {
+  "id": "118-hr-10545",
+  "congress": 118,
+  "type": "hr",
+  "number": "10545",
+  "identifier": "H.R. 10545 (118th)",
+  "law": "118-158",
+  "title": "American Relief Act, 2025",
+  "signed": "2024-12-21",
+  "industries": [
+   "defense",
+   "healthcare"
+  ]
+ },
+ {
+  "id": "118-hr-6513",
+  "congress": 118,
+  "type": "hr",
+  "number": "6513",
+  "identifier": "H.R. 6513 (118th)",
+  "law": "118-106",
+  "title": "COCOA Act of 2024",
+  "signed": "2024-10-04",
+  "industries": [
+   "agriculture",
+   "trade"
+  ]
+ },
+ {
+  "id": "118-s-870",
+  "congress": 118,
+  "type": "s",
+  "number": "870",
+  "identifier": "S. 870 (118th)",
+  "law": "118-67",
+  "title": "An act to authorize appropriations for the United States Fire Administration and firefighter assistance grant programs, to advance the benefits of nuclear energy, and for other purposes.",
+  "signed": "2024-07-09",
+  "industries": [
+   "utilities"
+  ]
+ },
+ {
+  "id": "118-s-2228",
+  "congress": 118,
+  "type": "s",
+  "number": "2228",
+  "identifier": "S. 2228 (118th)",
+  "law": "118-105",
+  "title": "Building Chips in America Act of 2023",
+  "signed": "2024-10-02",
+  "industries": [
+   "semiconductors"
+  ]
+ },
+ {
+  "id": "118-s-1648",
+  "congress": 118,
+  "type": "s",
+  "number": "1648",
+  "identifier": "S. 1648 (118th)",
+  "law": "118-85",
+  "title": "Launch Communications Act",
+  "signed": "2024-09-26",
+  "industries": [
+   "telecom",
+   "defense"
+  ]
+ },
+ {
+  "id": "118-hr-7377",
+  "congress": 118,
+  "type": "hr",
+  "number": "7377",
+  "identifier": "H.R. 7377 (118th)",
+  "law": "118-81",
+  "title": "Royalty Resiliency Act",
+  "signed": "2024-09-20",
+  "industries": [
+   "oil_gas"
+  ]
+ },
+ {
+  "id": "118-hr-3935",
+  "congress": 118,
+  "type": "hr",
+  "number": "3935",
+  "identifier": "H.R. 3935 (118th)",
+  "law": "118-63",
+  "title": "FAA Reauthorization Act of 2024",
+  "signed": "2024-05-16",
+  "industries": [
+   "infrastructure",
+   "defense"
+  ]
+ },
+ {
+  "id": "118-hr-1042",
+  "congress": 118,
+  "type": "hr",
+  "number": "1042",
+  "identifier": "H.R. 1042 (118th)",
+  "law": "118-62",
+  "title": "Prohibiting Russian Uranium Imports Act",
+  "signed": "2024-05-13",
+  "industries": [
+   "utilities",
+   "trade"
+  ]
+ },
+ {
+  "id": "118-hr-815",
+  "congress": 118,
+  "type": "hr",
+  "number": "815",
+  "identifier": "H.R. 815 (118th)",
+  "law": "118-50",
+  "title": "Making emergency supplemental appropriations for the fiscal year ending September 30, 2024, and for other purposes.",
+  "signed": "2024-04-24",
+  "industries": [
+   "defense"
+  ]
+ },
+ {
+  "id": "118-hr-7888",
+  "congress": 118,
+  "type": "hr",
+  "number": "7888",
+  "identifier": "H.R. 7888 (118th)",
+  "law": "118-49",
+  "title": "Reforming Intelligence and Securing America Act",
+  "signed": "2024-04-20",
+  "industries": [
+   "tech"
+  ]
+ },
+ {
+  "id": "118-hr-2882",
+  "congress": 118,
+  "type": "hr",
+  "number": "2882",
+  "identifier": "H.R. 2882 (118th)",
+  "law": "118-47",
+  "title": "Further Consolidated Appropriations Act, 2024",
+  "signed": "2024-03-23",
+  "industries": [
+   "defense",
+   "healthcare",
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "118-hr-4366",
+  "congress": 118,
+  "type": "hr",
+  "number": "4366",
+  "identifier": "H.R. 4366 (118th)",
+  "law": "118-42",
+  "title": "Consolidated Appropriations Act, 2024",
+  "signed": "2024-03-09",
+  "industries": [
+   "defense",
+   "healthcare",
+   "infrastructure"
+  ]
+ },
+ {
+  "id": "118-hr-2670",
+  "congress": 118,
+  "type": "hr",
+  "number": "2670",
+  "identifier": "H.R. 2670 (118th)",
+  "law": "118-31",
+  "title": "National Defense Authorization Act for Fiscal Year 2024",
+  "signed": "2023-12-22",
+  "industries": [
+   "defense",
+   "tech",
+   "semiconductors"
+  ]
+ },
+ {
+  "id": "118-s-2787",
+  "congress": 118,
+  "type": "s",
+  "number": "2787",
+  "identifier": "S. 2787 (118th)",
+  "law": "118-27",
+  "title": "5G SALE Act",
+  "signed": "2023-12-19",
+  "industries": [
+   "telecom"
+  ]
+ },
+ {
+  "id": "118-hr-3746",
+  "congress": 118,
+  "type": "hr",
+  "number": "3746",
+  "identifier": "H.R. 3746 (118th)",
+  "law": "118-5",
+  "title": "Fiscal Responsibility Act of 2023",
+  "signed": "2023-06-03",
+  "industries": [
+   "infrastructure",
+   "oil_gas",
+   "renewables"
+  ]
+ },
+ {
+  "id": "118-hr-4004",
+  "congress": 118,
+  "type": "hr",
+  "number": "4004",
+  "identifier": "H.R. 4004 (118th)",
+  "law": "118-13",
+  "title": "United States-Taiwan Initiative on 21st-Century Trade First Agreement Implementation Act",
+  "signed": "2023-08-07",
+  "industries": [
+   "trade",
+   "semiconductors"
+  ]
+ }
+]

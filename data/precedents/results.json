@@ -1,0 +1,3766 @@
+{
+ "114-hr-639": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-3996": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-2262": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Its United Launch Alliance joint venture with Boeing gains from extended launch liability indemnification through FY2025."
+   },
+   {
+    "ticker": "BA",
+    "name": "The Boeing Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Its United Launch Alliance joint venture and commercial crew program benefit from extended government indemnification and a clearer regulatory framework."
+   },
+   {
+    "ticker": "ORBK",
+    "name": "Orbital ATK, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "As a commercial launch provider, it benefits from extended third-party liability indemnification and the streamlined licensing and permitting provisions."
+   }
+  ]
+ },
+ "114-hr-2": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "HCA",
+    "name": "HCA Holdings",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Avoiding the scheduled SGR physician payment cuts and extending Medicare extenders supports physician payment stability and volumes for hospital operators with large employed physician groups and outpatient services."
+   },
+   {
+    "ticker": "MD",
+    "name": "Mednax",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Physician services company dependent on Medicare and Medicaid reimbursement benefits from averting the SGR cut and from the CHIP funding extension."
+   },
+   {
+    "ticker": "TVTY",
+    "name": "Tivity Health",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Chronic care management payments and alternative payment model incentives support preventive and care coordination services."
+   },
+   {
+    "ticker": "CNC",
+    "name": "Centene",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "CHIP reauthorization sustains Medicaid and CHIP managed care enrollment and funding for its government-sponsored plans."
+   },
+   {
+    "ticker": "AMED",
+    "name": "Amedisys",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Medicare extenders and payment stability benefit home health providers reliant on Medicare reimbursement."
+   }
+  ]
+ },
+ "114-s-1356": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The act authorizes additional DDG-51 destroyer procurement, a Flight III multiyear contract and incremental funding for the CVN-73 refueling, all of which support its Navy shipbuilding work."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The act authorizes DDG-51 destroyer procurement through Bath Iron Works and supports other General Dynamics programs."
+   },
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The act authorizes large procurement and RDT&E funding for its aircraft, missile and Littoral Combat Ship programs."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The act authorizes funding for strategic programs, aircraft and cyber and intelligence systems that it supplies."
+   },
+   {
+    "ticker": "BA",
+    "name": "Boeing",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The act authorizes procurement of rotary-wing and tanker aircraft and the A/MH-6 Little Bird replacement roadmap, all programs it supplies."
+   },
+   {
+    "ticker": "UTX",
+    "name": "United Technologies",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The act authorizes funding for UH-60 Blackhawk upgrades through Sikorsky (owned by Lockheed since 2015 but UTC-built fleet) and for F-35 engines from Pratt & Whitney."
+   }
+  ]
+ },
+ "114-hr-3116": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-1314": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "AFL",
+    "name": "Aflac Inc",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Not a strong fit; excluded in favor of better matches."
+   },
+   {
+    "ticker": "NAVI",
+    "name": "Navient Corp",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Section 301 allows automated calls to cell phones to collect federal government-owed debts, benefiting federal student loan servicers and collectors."
+   },
+   {
+    "ticker": "SLM",
+    "name": "SLM Corp",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Debt-collection call authorization for government-owed debt benefits student loan servicing and collection operations."
+   },
+   {
+    "ticker": "PRAA",
+    "name": "PRA Group",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Expanded ability to autodial cell phones for federal debt collection benefits government-contract debt collectors."
+   },
+   {
+    "ticker": "WRLD",
+    "name": "World Acceptance Corp",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Not a strong fit; excluded in favor of better matches."
+   }
+  ]
+ },
+ "114-hr-1624": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-2051": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-719": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-23": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-3236": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-3819": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "UNP",
+    "name": "Union Pacific Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The extension of the positive train control deadline from end-2015 to end-2018 defers large PTC capital spending and avoids penalties for a Class I railroad."
+   },
+   {
+    "ticker": "CSX",
+    "name": "CSX Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The three-year PTC deadline extension delays costly implementation and reduces near-term compliance risk for a Class I railroad."
+   },
+   {
+    "ticker": "NSC",
+    "name": "Norfolk Southern Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The PTC deadline extension to 2018 defers capital outlays and eliminates imminent penalty exposure for a Class I railroad."
+   },
+   {
+    "ticker": "KSU",
+    "name": "Kansas City Southern",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "As a Class I railroad it gets relief from the end-2015 PTC deadline, deferring compliance costs."
+   }
+  ]
+ },
+ "114-hr-2048": {
+  "material": false,
+  "companies": []
+ },
+ "114-s-808": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-2250": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-1191": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-5883": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-1295": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "VFC",
+    "name": "V.F. Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "AGOA's extension keeps duty-free access for apparel assembled in sub-Saharan Africa, which supports apparel importers' sourcing costs."
+   },
+   {
+    "ticker": "GIII",
+    "name": "G-III Apparel Group",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The law extends duty-free apparel preferences and GSP refunds, which lowers import duty costs for this apparel importer."
+   },
+   {
+    "ticker": "PVH",
+    "name": "PVH Corp.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Extended AGOA and GSP duty-free treatment, plus refunds of duties paid, reduce the tariff costs on its imported apparel."
+   }
+  ]
+ },
+ "114-hr-757": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-26": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "MMC",
+    "name": "Marsh & McLennan Companies",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "As the largest commercial insurance broker, it benefits from continued availability of terrorism coverage for clients and from the multi-state licensing streamlining under NARAB."
+   },
+   {
+    "ticker": "AON",
+    "name": "Aon plc",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "A major commercial broker that places terrorism coverage, it gains from TRIA's extension and NARAB's uniform licensing."
+   },
+   {
+    "ticker": "AJG",
+    "name": "Arthur J. Gallagher & Co.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Its brokerage business benefits from TRIA continuity and reduced multi-state licensing burdens under NARAB."
+   },
+   {
+    "ticker": "TRV",
+    "name": "The Travelers Companies",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "As a large commercial property-casualty insurer, it keeps the federal backstop for terrorism losses and workers' compensation exposure."
+   },
+   {
+    "ticker": "CB",
+    "name": "Chubb Limited",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "A major commercial P&C underwriter whose terrorism exposure stays backstopped by the federal program."
+   },
+   {
+    "ticker": "HIG",
+    "name": "The Hartford Financial Services Group",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Its commercial lines and workers' compensation writings keep the federal reinsurance backstop for terrorism losses."
+   }
+  ]
+ },
+ "114-s-2152": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-5325": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-3700": {
+  "material": false,
+  "companies": []
+ },
+ "114-s-2276": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-22": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "VMC",
+    "name": "Vulcan Materials Company",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Five-year highway funding authorization boosts demand for construction aggregates used in federal-aid road projects."
+   },
+   {
+    "ticker": "MLM",
+    "name": "Martin Marietta Materials",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Multi-year highway funding certainty increases aggregates demand for road construction."
+   },
+   {
+    "ticker": "URI",
+    "name": "United Rentals",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Higher infrastructure construction activity raises demand for equipment rentals."
+   },
+   {
+    "ticker": "CAT",
+    "name": "Caterpillar Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Increased highway construction spending supports demand for heavy construction equipment."
+   },
+   {
+    "ticker": "USCR",
+    "name": "US Concrete Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Multi-year highway funding supports ready-mixed concrete demand for road and bridge projects."
+   },
+   {
+    "ticker": "GBX",
+    "name": "Greenbrier Companies",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Rail provisions such as tank car safety and positive train control requirements add compliance costs for railcar makers and operators."
+   }
+  ]
+ },
+ "114-hr-4923": {
+  "material": false,
+  "companies": []
+ },
+ "114-s-1890": {
+  "material": false,
+  "companies": []
+ },
+ "114-s-3084": {
+  "material": false,
+  "companies": []
+ },
+ "114-s-2512": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "NLNK",
+    "name": "NewLink Genetics Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "It was developing a Zika vaccine candidate and could earn a tradable priority review voucher if approved."
+   },
+   {
+    "ticker": "INO",
+    "name": "Inovio Pharmaceuticals",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Its Zika DNA vaccine candidate was in early clinical trials and would qualify for a voucher upon approval."
+   },
+   {
+    "ticker": "NVAX",
+    "name": "Novavax",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "It was working on a Zika vaccine candidate that could become eligible for a priority review voucher."
+   }
+  ]
+ },
+ "114-hr-4188": {
+  "material": false,
+  "companies": []
+ },
+ "114-s-2328": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "AGO",
+    "name": "Assured Guaranty Ltd.",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "Largest monoline insurer of Puerto Rico municipal debt, facing exposure to a court-supervised restructuring and a stay on creditor litigation."
+   },
+   {
+    "ticker": "POP",
+    "name": "Popular, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Puerto Rico's largest bank holds substantial Commonwealth and local-government exposure and benefits from the stay on creditor suits and a path to stabilizing the island economy."
+   },
+   {
+    "ticker": "FBP",
+    "name": "First BanCorp",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Puerto Rico-based bank with heavy exposure to the island's economy and government obligations benefited from the stay and restructuring framework."
+   },
+   {
+    "ticker": "OFG",
+    "name": "OFG Bancorp",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Puerto Rico bank (Oriental) gains from the debt stay and oversight framework reducing the risk of a disorderly default."
+   },
+   {
+    "ticker": "MBI",
+    "name": "MBIA Inc.",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Insures Puerto Rico bonds and faces potential losses and claims under the restructuring process and litigation stay."
+   },
+   {
+    "ticker": "AMBC",
+    "name": "Ambac Financial Group",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Financial guarantor with Puerto Rico bond exposure subject to restructuring haircuts under Title III."
+   }
+  ]
+ },
+ "114-s-483": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "MCK",
+    "name": "McKesson Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "As a major controlled-substance distributor that had faced DEA suspension actions and settlements, it benefits from narrower suspension standards and a corrective-action-plan opportunity."
+   },
+   {
+    "ticker": "CAH",
+    "name": "Cardinal Health Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "As a top DEA-registered distributor that had faced license suspension actions, it benefits from higher thresholds for immediate suspension and added due process."
+   },
+   {
+    "ticker": "ABC",
+    "name": "AmerisourceBergen Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "As a leading controlled-substance wholesaler, it gains from clearer DEA registration-enforcement standards and the opportunity to submit corrective plans."
+   },
+   {
+    "ticker": "RAD",
+    "name": "Rite Aid Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "As a retail pharmacy dispensing controlled substances, it benefits from limits on DEA registration suspension and revocation powers."
+   },
+   {
+    "ticker": "WBA",
+    "name": "Walgreens Boots Alliance Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "As a large pharmacy dispenser that had faced DEA enforcement actions, it gains from tighter procedural requirements on DEA suspensions."
+   }
+  ]
+ },
+ "114-hr-875": {
+  "material": false,
+  "companies": []
+ },
+ "114-hr-6297": {
+  "material": false,
+  "companies": []
+ },
+ "114-s-612": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "FLR",
+    "name": "Fluor Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Authorizes numerous Army Corps water infrastructure projects and drinking water funding (including Flint aid) that create engineering and construction contract opportunities."
+   },
+   {
+    "ticker": "JEC",
+    "name": "Jacobs Engineering Group",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Water infrastructure authorizations and Corps project work expand demand for its engineering and program management services."
+   },
+   {
+    "ticker": "TTEK",
+    "name": "Tetra Tech",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Water resources and environmental engineering firm positioned to benefit from authorized Corps and drinking water projects."
+   },
+   {
+    "ticker": "AWK",
+    "name": "American Water Works Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Water infrastructure financing and drinking water provisions support utility investment and lower funding costs."
+   },
+   {
+    "ticker": "MLM",
+    "name": "Martin Marietta Materials",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Authorized water, harbor and dredging construction projects increase demand for aggregates."
+   },
+   {
+    "ticker": "ACM",
+    "name": "AECOM",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Large provider of design and construction management for federal water and navigation projects."
+   }
+  ]
+ },
+ "114-hr-5111": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "YELP",
+    "name": "Yelp Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The law voids contract clauses that gag consumer reviews, which should increase the volume of user-generated reviews on Yelp's platform."
+   }
+  ]
+ },
+ "114-s-2943": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The act authorizes FY2017 procurement and R&D funding for programs such as the F-35, Black Hawk helicopters (Sikorsky) and missile systems, which are core Lockheed revenue."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The act authorizes shipbuilding, submarine and combat vehicle funding that flows to Electric Boat, Bath Iron Works and Land Systems."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The act authorizes funding for LHA 8 amphibious assault ship construction and other Navy shipbuilding programs at its yards."
+   },
+   {
+    "ticker": "BA",
+    "name": "The Boeing Company",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The act authorizes multiyear contracts for AH-64E Apache helicopters and funds for other Boeing aircraft programs."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The act authorizes funds for bomber, aircraft, cyber and missile defense programs in which Northrop is a leading contractor."
+   },
+   {
+    "ticker": "RTN",
+    "name": "Raytheon Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The act authorizes procurement and R&D funding for missile, radar and air defense systems that Raytheon supplies."
+   }
+  ]
+ },
+ "114-hr-644": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "FDX",
+    "name": "FedEx Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The law raised the de minimis threshold to $800 and streamlined customs processing, which lowers clearance costs and friction for FedEx's express import volumes."
+   },
+   {
+    "ticker": "UPS",
+    "name": "United Parcel Service, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The higher de minimis threshold and the Automated Commercial Environment modernization reduce customs processing costs and delays for UPS's import volume, and UPS also operates a customs brokerage."
+   },
+   {
+    "ticker": "X",
+    "name": "United States Steel Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The act strengthened antidumping and countervailing duty enforcement, with evasion investigations and a new CBP Trade Remedy Law Enforcement Directorate, directly supporting domestic steel producers that rely on trade remedies."
+   },
+   {
+    "ticker": "AKS",
+    "name": "AK Steel Holding Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Tougher AD/CVD enforcement and duty evasion penalties help protect AK Steel from unfairly priced imports."
+   },
+   {
+    "ticker": "NUE",
+    "name": "Nucor Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Stronger trade remedy enforcement and a crackdown on duty evasion benefit this domestic steel producer, which is a frequent AD/CVD petitioner."
+   },
+   {
+    "ticker": "WMT",
+    "name": "Walmart Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Customs trusted-trader benefits and faster import processing can reduce its import costs, though the law's added enforcement scrutiny partly offsets this."
+   }
+  ]
+ },
+ "114-hr-34": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "ILMN",
+    "name": "Illumina Inc",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Funding for the Precision Medicine Initiative and NIH genomics research increases demand for sequencing instruments and services."
+   },
+   {
+    "ticker": "TMO",
+    "name": "Thermo Fisher Scientific Inc",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Increased NIH funding and the Cures Act's research investments raise spending on life-science tools and instruments."
+   },
+   {
+    "ticker": "MDT",
+    "name": "Medtronic plc",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Faster FDA device review pathways and breakthrough device programs lower time-to-market for new medical devices."
+   },
+   {
+    "ticker": "BSX",
+    "name": "Boston Scientific Corp",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Streamlined device approval and clinical evidence provisions speed up product launches."
+   },
+   {
+    "ticker": "BIIB",
+    "name": "Biogen Inc",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Regenerative medicine and accelerated approval provisions plus neuroscience funding (BRAIN Initiative) benefit its drug development pipeline."
+   },
+   {
+    "ticker": "CERN",
+    "name": "Cerner Corp",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Health IT interoperability and information-blocking provisions boost demand for EHR and data-exchange systems."
+   }
+  ]
+ },
+ "115-hjres-41": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "XOM",
+    "name": "Exxon Mobil Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Repeal of the SEC rule removes the requirement to disclose project-level payments to foreign governments, lowering compliance costs and competitive disclosure risks for a major global oil producer."
+   },
+   {
+    "ticker": "CVX",
+    "name": "Chevron Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Nullifying the rule spares Chevron from reporting country- and project-level payments to governments across its international operations."
+   },
+   {
+    "ticker": "COP",
+    "name": "ConocoPhillips",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The disapproval eliminates mandated payment disclosures for its international upstream projects, reducing compliance burden and competitive exposure."
+   },
+   {
+    "ticker": "OXY",
+    "name": "Occidental Petroleum Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Avoids new government-payment disclosure obligations for its overseas oil and gas operations."
+   },
+   {
+    "ticker": "FCX",
+    "name": "Freeport-McMoRan Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "As a major miner with significant payments to foreign governments such as Indonesia, it avoids the cost and contract-sensitivity of project-level disclosure."
+   },
+   {
+    "ticker": "APC",
+    "name": "Anadarko Petroleum Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Repeal removes disclosure requirements on payments to governments in foreign jurisdictions like Mozambique and Algeria where it operates."
+   }
+  ]
+ },
+ "115-hr-1238": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-3364": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LNG",
+    "name": "Cheniere Energy",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Sanctions on Russian energy export pipelines and projects and the push to boost European energy security favor US LNG exports to Europe."
+   },
+   {
+    "ticker": "XOM",
+    "name": "Exxon Mobil",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "Restrictions on investment in Russian energy projects threatened its joint ventures with Rosneft, and it had pending Russian drilling ventures."
+   },
+   {
+    "ticker": "RDSA",
+    "name": "Royal Dutch Shell",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Sanctions on Russian energy export pipelines and projects threatened European partners' Nord Stream 2 financing, in which Shell was a participant."
+   },
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Tougher Russia and Iran sanctions and the strengthened European security posture support demand for US defense systems among allies."
+   }
+  ]
+ },
+ "115-hr-4374": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-1": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "BAC",
+    "name": "Bank of America Corp",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The cut in the corporate tax rate from 35% to 21% directly raises after-tax earnings for this large, heavily taxed domestic bank."
+   },
+   {
+    "ticker": "WFC",
+    "name": "Wells Fargo & Co",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "As a mostly domestic lender with a high effective tax rate, it gains substantially from the 21% corporate rate."
+   },
+   {
+    "ticker": "T",
+    "name": "AT&T Inc",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "A domestically focused company with a high effective tax rate, it benefits from the lower corporate rate and full expensing of capital investment."
+   },
+   {
+    "ticker": "VZ",
+    "name": "Verizon Communications Inc",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Its US-centric, capital-intensive business benefits from the 21% rate and immediate expensing of equipment."
+   },
+   {
+    "ticker": "TOL",
+    "name": "Toll Brothers Inc",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Limits on the mortgage interest and state and local tax deductions reduce the appeal of high-end home purchases."
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla Inc",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "The House bill repeals the $7,500 plug-in electric vehicle credit, which would hurt demand for its cars."
+   }
+  ]
+ },
+ "115-hjres-37": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "As a leading federal contractor, it avoids the compliance burden and potential contract ineligibility risk from the Fair Pay and Safe Workplaces labor-violation disclosure rule."
+   },
+   {
+    "ticker": "BA",
+    "name": "The Boeing Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Large defense and NASA contractor relieved of the rule's requirement to disclose labor law violations by itself and subcontractors."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Major federal contractor avoids the added reporting and subcontractor-vetting costs of the blacklisting rule."
+   },
+   {
+    "ticker": "RTN",
+    "name": "Raytheon Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Heavy federal contract revenue means it avoids the compliance costs and contracting risk of the repealed labor-compliance rule."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Dependent on federal contracts, it is spared the new labor violation disclosure and potential debarment-type exposure."
+   },
+   {
+    "ticker": "BAH",
+    "name": "Booz Allen Hamilton Holding Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Nearly all revenue is from federal contracts, so eliminating the rule's disclosure and compliance burden is directly beneficial."
+   }
+  ]
+ },
+ "115-hr-304": {
+  "material": false,
+  "companies": []
+ },
+ "115-sjres-34": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "CMCSA",
+    "name": "Comcast Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Repeal of the FCC broadband privacy rule spares the largest US ISP the opt-in consent and data security compliance costs and preserves its ability to monetize customer data for advertising."
+   },
+   {
+    "ticker": "T",
+    "name": "AT&T Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "As a major broadband and wireless provider with growing advertising ambitions, AT&T avoids stricter opt-in consent limits on using customer browsing data."
+   },
+   {
+    "ticker": "VZ",
+    "name": "Verizon Communications Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Verizon, which was building an ad business through its AOL acquisition, avoids restrictions on using broadband customer data and the associated compliance costs."
+   },
+   {
+    "ticker": "CHTR",
+    "name": "Charter Communications, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The cable broadband provider avoids new privacy and data security compliance obligations and opt-in requirements for using customer data."
+   },
+   {
+    "ticker": "CTL",
+    "name": "CenturyLink, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The broadband provider avoids the compliance burden of the FCC's privacy and breach notification rules."
+   }
+  ]
+ },
+ "115-hr-3110": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-2810": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes multiyear procurement of Arleigh Burke destroyers, LPD-30/LX(R) amphibious ships, and carrier funding, all built at HII shipyards."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes up to 15 destroyers (Bath Iron Works) and 13 Virginia-class submarines (Electric Boat), plus Army vehicle programs."
+   },
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes higher procurement for F-35 and other aircraft, missile defense, and Navy combat systems."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Benefits from authorized funding for the E-8 JSTARS fleet, B-21 bomber, and strategic and cyber programs."
+   },
+   {
+    "ticker": "BA",
+    "name": "Boeing",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Authorizes V-22 Osprey multiyear contracts (with Bell) and other aircraft and tanker procurement."
+   },
+   {
+    "ticker": "RTN",
+    "name": "Raytheon",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Higher authorized funding for missiles, missile defense, and radar and sensor systems."
+   }
+  ]
+ },
+ "115-hjres-111": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "WFC",
+    "name": "Wells Fargo & Company",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Wells Fargo relies on mandatory arbitration clauses in consumer deposit and card agreements and faced heavy class-action exposure from its sales-practices scandal, which the rule would have opened up."
+   },
+   {
+    "ticker": "COF",
+    "name": "Capital One Financial Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "As a large credit card and consumer lender that uses arbitration clauses, Capital One avoids the class-action litigation the rule would have permitted."
+   },
+   {
+    "ticker": "SYF",
+    "name": "Synchrony Financial",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Synchrony's private-label credit card business depends on arbitration clauses to limit consumer class-action liability."
+   },
+   {
+    "ticker": "DFS",
+    "name": "Discover Financial Services",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Discover's card and consumer loan agreements use mandatory arbitration, which the repeal preserves."
+   },
+   {
+    "ticker": "ADS",
+    "name": "Alliance Data Systems Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Its card services unit issues private-label credit cards with arbitration clauses that remain enforceable against class actions."
+   },
+   {
+    "ticker": "NAVI",
+    "name": "Navient Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Navient, a student loan servicer facing consumer litigation, keeps arbitration protection in its contracts after the repeal."
+   }
+  ]
+ },
+ "115-hr-2430": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "TEVA",
+    "name": "Teva Pharmaceutical Industries",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "As the largest generic drug maker, it faces the new annual generic drug applicant program fee based on the number of approved applications it holds."
+   },
+   {
+    "ticker": "MYL",
+    "name": "Mylan N.V.",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "As a major generic drug maker with a large portfolio of approved applications, it bears the new per-application-holder program fees under GDUFA II."
+   },
+   {
+    "ticker": "PRGO",
+    "name": "Perrigo Company plc",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Its generic and store-brand drug portfolio is subject to the new annual generic applicant program fee."
+   },
+   {
+    "ticker": "MDT",
+    "name": "Medtronic plc",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "As a leading device maker it pays higher MDUFA IV fees, and the law removes the FDA's authority to waive or reduce device fees."
+   },
+   {
+    "ticker": "PFE",
+    "name": "Pfizer Inc.",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "As a large brand and biosimilar developer it pays the new program fees and must meet expanded pediatric cancer study requirements."
+   }
+  ]
+ },
+ "115-hjres-38": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "BTU",
+    "name": "Peabody Energy Corp",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "As the largest US coal producer with major surface mining operations, it avoids the compliance costs and reduced mineable reserves the Stream Protection Rule would have imposed."
+   },
+   {
+    "ticker": "ARCH",
+    "name": "Arch Coal Inc",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Its large surface and mountaintop mining operations in Appalachia and the Powder River Basin avoid the rule's stream buffer and restoration requirements."
+   },
+   {
+    "ticker": "CNX",
+    "name": "CONSOL Energy Inc",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Its Appalachian coal operations avoid additional costs and restrictions from the rule."
+   },
+   {
+    "ticker": "CLD",
+    "name": "Cloud Peak Energy Inc",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "A pure-play surface coal miner in the Powder River Basin, it avoids the rule's added monitoring and reclamation costs."
+   },
+   {
+    "ticker": "WLB",
+    "name": "Westmoreland Coal Co",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Its US surface coal mines avoid the rule's added compliance and reclamation burdens."
+   },
+   {
+    "ticker": "HCR",
+    "name": "Hallador Energy Co",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Its Indiana coal mining operations avoid the rule's additional regulatory costs."
+   }
+  ]
+ },
+ "115-hr-7279": {
+  "material": false,
+  "companies": []
+ },
+ "115-s-2765": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-1892": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "PGTI",
+    "name": "PGT Innovations",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Disaster relief funding for hurricane-hit Florida and Gulf regions boosts rebuilding demand for impact-resistant windows and doors."
+   },
+   {
+    "ticker": "VMC",
+    "name": "Vulcan Materials",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Army Corps and infrastructure repair appropriations after hurricanes increase demand for aggregates and construction materials."
+   },
+   {
+    "ticker": "FLR",
+    "name": "Fluor Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Disaster recovery and Corps of Engineers construction funding expands federal reconstruction contract opportunities."
+   },
+   {
+    "ticker": "ACM",
+    "name": "AECOM",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Supplemental appropriations for disaster recovery and FEMA/Corps work support AECOM's government engineering and recovery contracts."
+   },
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Raised defense funding for DOD procurement and operations benefits major defense contractors."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Added DOD operation and maintenance and procurement funds support naval shipbuilding and repair, including Gulf Coast storm-related work."
+   }
+  ]
+ },
+ "115-s-3628": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-6347": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-1733": {
+  "material": false,
+  "companies": []
+ },
+ "115-s-512": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "CCJ",
+    "name": "Cameco Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Streamlined uranium recovery licensing and a more favorable regulatory framework for nuclear power support uranium demand and lower licensing costs."
+   },
+   {
+    "ticker": "BWXT",
+    "name": "BWX Technologies, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Faster, staged licensing of advanced reactors and accident tolerant fuel supports demand for its nuclear components and fuel work."
+   },
+   {
+    "ticker": "UEC",
+    "name": "Uranium Energy Corp",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Flat-fee pilot and efficiency reforms for uranium recovery licensing reduce permitting cost and delay for its in-situ recovery projects."
+   },
+   {
+    "ticker": "URG",
+    "name": "Ur-Energy Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Uranium recovery licensing reforms and a flat-fee pilot lower regulatory cost and time for its in-situ recovery operations."
+   }
+  ]
+ },
+ "115-hr-2": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "CORT",
+    "name": "Corteva",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Not listed on signing date, so excluded"
+   }
+  ]
+ },
+ "115-hr-6651": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-7187": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-6227": {
+  "material": false,
+  "companies": []
+ },
+ "115-s-3021": {
+  "material": false,
+  "companies": []
+ },
+ "115-s-2554": {
+  "material": false,
+  "companies": []
+ },
+ "115-s-96": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-1551": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "SPOT",
+    "name": "Spotify Technology S.A.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The blanket mechanical license gives streaming services legal certainty and protection from copyright infringement suits over musical works."
+   },
+   {
+    "ticker": "P",
+    "name": "Pandora Media",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Pandora benefits from the new blanket license and from federal coverage of pre-1972 recordings, which reduces litigation risk over old catalog."
+   },
+   {
+    "ticker": "SIRI",
+    "name": "Sirius XM Holdings",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "Federalizing pre-1972 recordings and adding producer royalties raise Sirius XM's royalty costs and licensing burden for its large oldies catalog."
+   },
+   {
+    "ticker": "WMG",
+    "name": "Warner Music Group",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "As a major label and publisher, it gains from pre-1972 federal protection and from streamlined mechanical royalty collection."
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon.com",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Amazon Music gains from the blanket license that reduces the cost and legal risk of licensing musical works."
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Apple Music benefits from the simpler blanket license and reduced infringement liability for streaming musical works."
+   }
+  ]
+ },
+ "115-s-2553": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-6": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "BDSI",
+    "name": "BioDelivery Sciences International",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Higher buprenorphine waiver patient limits and expanded Medicaid and Medicare coverage of medication-assisted treatment boost demand for its Belbuca and Bunavail buprenorphine products."
+   },
+   {
+    "ticker": "IVAX",
+    "name": "Indivior PLC",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Indivior was not US-listed on the signing date, so this entry is unreliable."
+   },
+   {
+    "ticker": "ENDP",
+    "name": "Endo International",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "FDA opioid prescribing guidance, packaging and disposal mandates, and Medicare/Medicaid opioid utilization limits constrain its opioid analgesic sales."
+   },
+   {
+    "ticker": "CVS",
+    "name": "CVS Health",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Mandatory e-prescribing of controlled substances, Medicare drug-management programs, and payment suspension for suspected pharmacy fraud raise compliance costs and risk for its pharmacy and Part D businesses."
+   },
+   {
+    "ticker": "WBA",
+    "name": "Walgreens Boots Alliance",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Opioid utilization limits, e-prescribing mandates, and pharmacy payment-suspension authority add compliance burden and reduce controlled-substance dispensing."
+   },
+   {
+    "ticker": "MNK",
+    "name": "Mallinckrodt plc",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "Opioid prescribing limits, FDA guidance, and packaging requirements pressure demand for its generic opioid and opioid-based pain products."
+   }
+  ]
+ },
+ "115-hr-1109": {
+  "material": false,
+  "companies": []
+ },
+ "115-s-97": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-4318": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-302": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "AAL",
+    "name": "American Airlines Group",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Act provides stable multi-year FAA funding, ATC modernization, and consumer provisions without imposing costly new airline mandates, though PFC changes and compensation rules add minor costs."
+   },
+   {
+    "ticker": "DAL",
+    "name": "Delta Air Lines",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Five-year reauthorization avoids shutdown risk and funds air traffic control improvements benefiting large carriers."
+   },
+   {
+    "ticker": "UAL",
+    "name": "United Airlines Holdings",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Long-term FAA funding certainty and NextGen investment support operations at its major hubs."
+   },
+   {
+    "ticker": "LUV",
+    "name": "Southwest Airlines",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Stable FAA funding and airspace modernization benefit a high-frequency domestic carrier."
+   }
+  ]
+ },
+ "115-hr-5895": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "BWXT",
+    "name": "BWX Technologies",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Funds DOE naval reactor and defense nuclear programs (NNSA) that make up most of BWXT's revenue."
+   },
+   {
+    "ticker": "FLR",
+    "name": "Fluor Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Large DOE cleanup and Army Corps/military construction contractor benefiting from environmental management and construction appropriations."
+   },
+   {
+    "ticker": "JEC",
+    "name": "Jacobs Engineering Group",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "DOE environmental cleanup and Corps/military construction engineering work is funded by these appropriations."
+   },
+   {
+    "ticker": "AECOM",
+    "name": "AECOM",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Manages DOE sites and does Corps of Engineers and military construction work funded by the bill."
+   }
+  ]
+ },
+ "115-s-1182": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-4743": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-5515": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes contracting for the CVN-81 Ford class carrier and Virginia class submarines in FY2022 and FY2023, which it builds."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Electric Boat builds Virginia class submarines and the bill adds boats in FY2022-23, with further authorization for ships and expeditionary fast transports."
+   },
+   {
+    "ticker": "BA",
+    "name": "Boeing",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes F/A-18E/F and EA-18G Super Hornets, KC-46A tankers and KC-10 retention limits, and funds VC-25B support."
+   },
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes multiyear C-130J procurement and funds F-35 and missile programs."
+   },
+   {
+    "ticker": "RTN",
+    "name": "Raytheon Company",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes procurement of up to 625 Standard Missile-6 missiles and other missile defense programs."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes up to 24 E-2D Advanced Hawkeye aircraft, B-52H modernization work, and EC-130H Compass Call recapitalization funding."
+   }
+  ]
+ },
+ "115-hr-6157": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "FY2019 DOD procurement and RDT&E appropriations fund major Lockheed programs such as the F-35, missiles and space systems."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Shipbuilding and combat vehicle procurement funding supports General Dynamics' Electric Boat, Bath Iron Works and Land Systems."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Appropriations for the B-21 bomber, missile defense and space programs drive Northrop revenue."
+   },
+   {
+    "ticker": "RTN",
+    "name": "Raytheon Company",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Missile, air defense and munitions procurement funding directly supports Raytheon's backlog."
+   },
+   {
+    "ticker": "BA",
+    "name": "The Boeing Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Aircraft procurement funding for tankers, F/A-18, and helicopters benefits Boeing's defense segment."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Navy shipbuilding and conversion appropriations fund carriers, destroyers and amphibious ships built by Huntington Ingalls."
+   }
+  ]
+ },
+ "115-s-2155": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "ZION",
+    "name": "Zions Bancorporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Raised Dodd-Frank enhanced prudential standards threshold to $250 billion relieves regional banks of stress testing and other heightened requirements, though Zions was already below $250B and benefits mostly from reduced regulatory burden."
+   },
+   {
+    "ticker": "SIVB",
+    "name": "SVB Financial Group",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "With roughly $50B in assets it was subject to mandatory enhanced prudential standards that the law lifted, reducing compliance costs."
+   },
+   {
+    "ticker": "SBNY",
+    "name": "Signature Bank",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Its crossing of the old $50B threshold would have triggered stress testing and heightened oversight, now removed, and reciprocal deposit relief aids its funding."
+   },
+   {
+    "ticker": "CFG",
+    "name": "Citizens Financial Group",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "A $150B regional bank that gained relief from the $50B enhanced supervision and stress testing regime."
+   },
+   {
+    "ticker": "FITB",
+    "name": "Fifth Third Bancorp",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "A large regional bank freed from automatic enhanced prudential standards and company-run stress tests, lowering compliance cost."
+   },
+   {
+    "ticker": "KEY",
+    "name": "KeyCorp",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "A regional bank with about $140B in assets that benefits from the higher threshold for heightened Dodd-Frank oversight."
+   }
+  ]
+ },
+ "115-sjres-57": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "ALLY",
+    "name": "Ally Financial Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "As the largest US indirect auto lender, it avoids CFPB fair-lending scrutiny of dealer markup practices and related compliance and litigation costs."
+   },
+   {
+    "ticker": "SC",
+    "name": "Santander Consumer USA Holdings Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "A large subprime indirect auto lender relying on dealer-originated loans, it is relieved of CFPB disparate-impact guidance on dealer markups."
+   },
+   {
+    "ticker": "CACC",
+    "name": "Credit Acceptance Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Its dealer-based auto financing model avoids heightened regulatory risk from CFPB indirect lending guidance."
+   },
+   {
+    "ticker": "AN",
+    "name": "AutoNation Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Dealers keep discretion over finance markups, protecting finance and insurance income."
+   },
+   {
+    "ticker": "COF",
+    "name": "Capital One Financial Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Its sizable indirect auto lending business avoids added fair-lending compliance burdens."
+   }
+  ]
+ },
+ "116-s-4054": {
+  "material": false,
+  "companies": []
+ },
+ "115-hr-1625": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The omnibus's large defense funding increase, including F-35 and missile procurement, directly raises revenue for major prime contractors."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Higher FY2018 defense appropriations fund bombers, missile defense and space programs where Northrop is a prime contractor."
+   },
+   {
+    "ticker": "RTN",
+    "name": "Raytheon Company",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Increased missile, air defense and munitions procurement funding flows directly to Raytheon's core product lines."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The bill's boosted shipbuilding, combat vehicle and Gulfstream-adjacent defense budgets support General Dynamics' revenue."
+   },
+   {
+    "ticker": "BA",
+    "name": "The Boeing Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Defense procurement funding for aircraft such as the KC-46, F/A-18 and helicopters, plus the FAA extension, benefits Boeing."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Increased Navy shipbuilding appropriations directly fund Huntington Ingalls' carrier, destroyer and amphibious ship programs."
+   }
+  ]
+ },
+ "115-hr-3445": {
+  "material": false,
+  "companies": []
+ },
+ "116-hr-1503": {
+  "material": false,
+  "companies": []
+ },
+ "116-hr-5273": {
+  "material": false,
+  "companies": []
+ },
+ "116-hr-3055": {
+  "material": false,
+  "companies": []
+ },
+ "116-hr-1957": {
+  "material": false,
+  "companies": []
+ },
+ "116-hr-4998": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "ERIC",
+    "name": "Telefonaktiebolaget LM Ericsson",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Rip-and-replace funding for small carriers removing Huawei/ZTE gear creates demand for trusted-vendor network equipment like Ericsson's."
+   },
+   {
+    "ticker": "NOK",
+    "name": "Nokia Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Small carriers reimbursed to replace Huawei/ZTE equipment represent a new market for non-Chinese vendors such as Nokia."
+   },
+   {
+    "ticker": "CIEN",
+    "name": "Ciena Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Replacement of prohibited optical and network gear at carriers funded by the reimbursement program benefits trusted suppliers like Ciena."
+   },
+   {
+    "ticker": "ZTCOY",
+    "name": "ZTE Corporation",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Its equipment is targeted for prohibition and removal from US networks, curbing US sales."
+   }
+  ]
+ },
+ "116-s-4116": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LC",
+    "name": "LendingClub Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "As a bank holding company it could continue originating fee-generating PPP loans through the extended application window."
+   },
+   {
+    "ticker": "LMFA",
+    "name": "LM Funding America",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Extended PPP authority gives small-business lenders more time to originate government-guaranteed loans and earn processing fees."
+   },
+   {
+    "ticker": "CASH",
+    "name": "Pathward Financial (Meta Financial Group)",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Its bank subsidiary participates in PPP lending and earns fees through the extended window."
+   },
+   {
+    "ticker": "CSWC",
+    "name": "Capital Southwest Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Small-business-focused lenders and their borrowers benefit from the continued PPP program."
+   }
+  ]
+ },
+ "116-s-945": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "BABA",
+    "name": "Alibaba Group Holding Ltd",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "As a large China-based US-listed issuer audited by a firm the PCAOB could not inspect, it faced new disclosure requirements and potential delisting after three non-inspection years."
+   },
+   {
+    "ticker": "BIDU",
+    "name": "Baidu Inc",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "Its US-listed ADSs were exposed to delisting risk and CCP-related disclosure mandates because its auditor was not PCAOB-inspectable."
+   },
+   {
+    "ticker": "JD",
+    "name": "JD.com Inc",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "A US-listed Chinese issuer with uninspected auditors, facing delisting risk and government ownership and CCP disclosure requirements."
+   },
+   {
+    "ticker": "PDD",
+    "name": "Pinduoduo Inc",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "A US-listed China-based issuer subject to the three-year non-inspection trading ban and new ownership and CCP disclosures."
+   },
+   {
+    "ticker": "NIO",
+    "name": "NIO Inc",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "Its NYSE-listed ADSs faced delisting risk and added disclosure burdens as a China-based issuer using a non-inspectable auditor."
+   },
+   {
+    "ticker": "ZTO",
+    "name": "ZTO Express (Cayman) Inc",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "A US-listed Chinese issuer facing the same PCAOB inspection-related delisting risk and disclosure obligations."
+   }
+  ]
+ },
+ "116-hr-5430": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "F",
+    "name": "Ford Motor Company",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Integrated North American auto production gains tariff-free certainty under USMCA, though the new rules of origin and labor value content add some compliance costs."
+   },
+   {
+    "ticker": "GM",
+    "name": "General Motors Company",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Large Mexico and Canada manufacturing footprint benefits from preserved duty-free trade and removal of the threat of new auto tariffs."
+   },
+   {
+    "ticker": "CP",
+    "name": "Canadian Pacific Railway Limited",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Cross-border rail volumes in autos, grain and other goods are supported by continued stable North American trade."
+   },
+   {
+    "ticker": "KSU",
+    "name": "Kansas City Southern",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Its US-Mexico rail network depends directly on cross-border freight, which the agreement secures."
+   },
+   {
+    "ticker": "ADM",
+    "name": "Archer-Daniels-Midland Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Agricultural exports and dairy and grain trade with Mexico and Canada are protected and expanded under the agreement."
+   },
+   {
+    "ticker": "TSN",
+    "name": "Tyson Foods, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Mexico and Canada are major export markets for US meat, and the agreement preserves tariff-free access."
+   }
+  ]
+ },
+ "116-hr-2157": {
+  "material": false,
+  "companies": []
+ },
+ "116-hr-748": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "DAL",
+    "name": "Delta Air Lines",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Airline payroll support grants and loan facilities under the Act's economic stabilization title provided direct federal funding to cover employee wages and liquidity."
+   },
+   {
+    "ticker": "UAL",
+    "name": "United Airlines Holdings",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Eligible for CARES Act payroll support grants and Treasury loans for passenger air carriers."
+   },
+   {
+    "ticker": "AAL",
+    "name": "American Airlines Group",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Received payroll support program funds and loan eligibility directly from the Act's aviation relief provisions."
+   },
+   {
+    "ticker": "LUV",
+    "name": "Southwest Airlines",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Payroll support grants and loan access under the Act directly reduced its liquidity risk and labor costs."
+   },
+   {
+    "ticker": "BA",
+    "name": "Boeing Co",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The Act made national security-critical businesses eligible for Treasury loans and loan guarantees, giving Boeing access to federal liquidity support."
+   },
+   {
+    "ticker": "HA",
+    "name": "Hawaiian Holdings",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "As a passenger air carrier it qualified for payroll support grants and loans, which were large relative to its size."
+   }
+  ]
+ },
+ "116-hr-6074": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "MRNA",
+    "name": "Moderna, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The act funds vaccine development and procurement, and Moderna had an NIH-partnered coronavirus vaccine candidate in development."
+   },
+   {
+    "ticker": "INO",
+    "name": "Inovio Pharmaceuticals, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Funding for countermeasure and vaccine development directly supports Inovio's COVID-19 DNA vaccine program."
+   },
+   {
+    "ticker": "GILD",
+    "name": "Gilead Sciences, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Funding for therapeutics development and procurement could benefit Gilead's remdesivir program."
+   },
+   {
+    "ticker": "NVAX",
+    "name": "Novavax, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Appropriations for vaccine R&D and manufacturing support Novavax's coronavirus vaccine candidate."
+   },
+   {
+    "ticker": "HOLX",
+    "name": "Hologic, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Funds for diagnostics, public health labs and testing support demand for Hologic's molecular testing products."
+   },
+   {
+    "ticker": "QDEL",
+    "name": "Quidel Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Funding for state and local public health response and testing expands the market for Quidel's diagnostic tests."
+   }
+  ]
+ },
+ "116-hr-4378": {
+  "material": false,
+  "companies": []
+ },
+ "116-s-1790": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The FY2020 NDAA authorizes substantial funding for F-35 aircraft procurement and missile and space programs, which are core Lockheed businesses."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The bill authorizes shipbuilding funds for carriers, submarines and amphibious ships that HII builds."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The bill authorizes submarine (Virginia and Columbia class), destroyer and combat vehicle funding in General Dynamics' Marine Systems and Combat Systems segments."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The bill funds the B-21 bomber, the ground-based strategic deterrent, and space and missile defense programs."
+   },
+   {
+    "ticker": "BA",
+    "name": "The Boeing Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The bill authorizes procurement of Boeing platforms such as the KC-46 tanker, F-15EX, P-8 and helicopters."
+   },
+   {
+    "ticker": "RTN",
+    "name": "Raytheon Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The bill authorizes funding for missile, radar and air defense programs central to Raytheon's product lines."
+   }
+  ]
+ },
+ "116-hr-1158": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "FY2020 defense procurement and RDT&E funding supports F-35 aircraft, missile and space programs that are core Lockheed revenue."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Shipbuilding, combat vehicle and munitions procurement funding directly supports General Dynamics' Electric Boat, Bath Iron Works and land systems."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Funding for B-21 development, missile defense, space and ammunition programs directly flows to Northrop contracts."
+   },
+   {
+    "ticker": "RTN",
+    "name": "Raytheon Company",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Appropriations for missiles, air defense and radar procurement are core to Raytheon's defense revenue."
+   },
+   {
+    "ticker": "BA",
+    "name": "The Boeing Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Defense aircraft procurement funding such as KC-46, F-15EX and helicopters supports Boeing's defense segment."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Navy shipbuilding and conversion appropriations directly fund carriers, destroyers and amphibious ships built by Huntington Ingalls."
+   }
+  ]
+ },
+ "116-hjres-31": {
+  "material": false,
+  "companies": []
+ },
+ "116-hr-1865": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "BA",
+    "name": "Boeing Co",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The appropriations package funds the FAA and DOT programs, including aviation safety and certification oversight, which supports aerospace operations."
+   },
+   {
+    "ticker": "CCL",
+    "name": "Carnival Corp",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The package funds federal agencies that oversee cruise operations."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Energy and Water appropriations fund NNSA naval reactor programs that HII supports."
+   },
+   {
+    "ticker": "BWXT",
+    "name": "BWX Technologies",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Energy and Water appropriations fund naval nuclear propulsion and NNSA programs, which are BWXT's core revenue source."
+   },
+   {
+    "ticker": "FLR",
+    "name": "Fluor Corp",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Energy and Water appropriations fund DOE environmental cleanup and Military Construction funds projects, supporting Fluor's government contracts."
+   },
+   {
+    "ticker": "J",
+    "name": "Jacobs Engineering Group",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Funding for DOE cleanup, military construction and infrastructure programs supports Jacobs' federal contracts."
+   }
+  ]
+ },
+ "116-s-893": {
+  "material": false,
+  "companies": []
+ },
+ "116-hr-6395": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The FY2021 NDAA authorizes funding for F-35 aircraft, missiles, and space programs that are core Lockheed revenue sources."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The bill authorizes shipbuilding, submarine, and combat vehicle procurement that drives General Dynamics' Electric Boat, Bath Iron Works, and land systems revenue."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorized shipbuilding and conversion funding supports Huntington Ingalls' Navy carrier, amphibious ship, and destroyer programs."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The bill authorizes funding for strategic programs, space activities, and aircraft such as the B-21 and ground-based missile defense, which are central to Northrop's business."
+   },
+   {
+    "ticker": "RTX",
+    "name": "Raytheon Technologies Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Authorized missile, missile defense, and aircraft engine procurement and R&D funds flow to Raytheon's weapons and Pratt & Whitney businesses."
+   },
+   {
+    "ticker": "BA",
+    "name": "The Boeing Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The bill authorizes aircraft procurement such as the F-15EX, KC-46, and F/A-18 that provides defense revenue to Boeing."
+   }
+  ]
+ },
+ "116-hr-133": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Division C funds DOD procurement including F-35 aircraft and missile programs that are core Lockheed revenue."
+   },
+   {
+    "ticker": "RTX",
+    "name": "Raytheon Technologies Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "DOD appropriations fund missile, air defense, and engine programs that Raytheon supplies."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Defense appropriations fund B-21 bomber, missile defense, and space programs that Northrop builds."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "DOD shipbuilding and combat vehicle procurement funding flows to General Dynamics' Electric Boat, Bath Iron Works, and land systems units."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Navy shipbuilding procurement lines in Division C fund the carriers, destroyers, and amphibious ships HII constructs."
+   },
+   {
+    "ticker": "BA",
+    "name": "The Boeing Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Defense procurement funds Boeing military aircraft, tankers, and helicopters, and NASA appropriations fund its space programs."
+   }
+  ]
+ },
+ "116-hr-266": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "HCA",
+    "name": "HCA Healthcare",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Large hospital operator eligible for a share of the $75 billion provider reimbursement fund for COVID-related expenses and lost revenue."
+   },
+   {
+    "ticker": "THC",
+    "name": "Tenet Healthcare",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Hospital operator that benefits from the $75 billion provider relief fund compensating lost revenue from deferred elective procedures."
+   },
+   {
+    "ticker": "CYH",
+    "name": "Community Health Systems",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Hospital chain, including rural facilities, that receives reimbursement from the $75 billion provider relief fund."
+   },
+   {
+    "ticker": "UHS",
+    "name": "Universal Health Services",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Hospital and behavioral health operator eligible for provider relief reimbursement of lost revenue."
+   },
+   {
+    "ticker": "DGX",
+    "name": "Quest Diagnostics",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The $25 billion testing appropriation funds COVID-19 testing, raising demand for commercial lab testing."
+   },
+   {
+    "ticker": "LH",
+    "name": "Laboratory Corporation of America",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The $25 billion testing funding, including testing for the uninsured, supports higher COVID-19 testing volume at commercial labs."
+   }
+  ]
+ },
+ "116-hr-3401": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "GEO",
+    "name": "The GEO Group, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Added ICE and HHS funding for migrant detention and shelter capacity could increase contract demand for private detention operators."
+   },
+   {
+    "ticker": "CXW",
+    "name": "CoreCivic, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Additional ICE and CBP appropriations support demand for privately operated detention facilities and related services."
+   }
+  ]
+ },
+ "116-s-1822": {
+  "material": false,
+  "companies": []
+ },
+ "116-hr-3877": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The law raises FY2020 and FY2021 defense discretionary spending caps, which supports funding for major weapons programs such as the F-35."
+   },
+   {
+    "ticker": "RTN",
+    "name": "Raytheon Company",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Higher defense spending limits increase the budget available for missile and defense electronics procurement."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Higher defense caps support funding for its bomber, space and missile defense programs."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Increased defense budget caps support shipbuilding, combat vehicle and IT contract funding."
+   }
+  ]
+ },
+ "116-hr-6201": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LH",
+    "name": "Laboratory Corporation of America Holdings",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The law requires coverage of COVID-19 diagnostic testing with no cost-sharing and funds testing for the uninsured, driving test volume and reimbursement for commercial labs."
+   },
+   {
+    "ticker": "DGX",
+    "name": "Quest Diagnostics Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Mandated free coverage of COVID-19 testing by insurers and federal reimbursement for uninsured testing expand paid demand for Quest's testing services."
+   },
+   {
+    "ticker": "ABT",
+    "name": "Abbott Laboratories",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Funded and insurer-covered COVID-19 diagnostic testing increases demand for Abbott's diagnostic tests and platforms."
+   },
+   {
+    "ticker": "RHHBY",
+    "name": "Roche Holding AG",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Free testing coverage for COVID-19 boosts demand for Roche's molecular diagnostic assays sold in the US."
+   },
+   {
+    "ticker": "DAL",
+    "name": "Delta Air Lines, Inc.",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Mandated paid sick leave for employers with under 500 employees was in the law, but large employers like airlines were excluded, so the net effect is limited and this entry is weak."
+   },
+   {
+    "ticker": "HQY",
+    "name": "HealthEquity, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The law's health coverage provisions for testing and HSA-eligible high-deductible plan flexibility for COVID-19 testing and telehealth support HSA account usage."
+   }
+  ]
+ },
+ "116-s-881": {
+  "material": false,
+  "companies": []
+ },
+ "116-hr-7010": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LC",
+    "name": "LendingClub Corporation",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Not a clear PPP lender; excluded in favor of better fits."
+   }
+  ]
+ },
+ "116-s-2107": {
+  "material": false,
+  "companies": []
+ },
+ "116-hr-2336": {
+  "material": false,
+  "companies": []
+ },
+ "116-hr-1668": {
+  "material": false,
+  "companies": []
+ },
+ "116-s-1749": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "PFSI",
+    "name": "PennyMac Financial Services",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "A large VA-loan originator and servicer that benefits from fewer refinance seasoning constraints and less prepayment-driven churn from VA IRRRL practices."
+   },
+   {
+    "ticker": "RKT",
+    "name": "Rocket Companies",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Rocket was not yet listed on the signing date, so this entry is invalid and should be disregarded."
+   }
+  ]
+ },
+ "116-hr-991": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "HBI",
+    "name": "Hanesbrands Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Hanesbrands runs large apparel assembly and sewing operations in the Caribbean Basin (including Haiti and the Dominican Republic), so extending duty-free CBERA treatment preserves its tariff savings."
+   },
+   {
+    "ticker": "GIL",
+    "name": "Gildan Activewear Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Gildan manufactures basic apparel in Honduras and the Dominican Republic and benefits from continued preferential duty access to the US market."
+   },
+   {
+    "ticker": "PVH",
+    "name": "PVH Corp.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "PVH sources apparel from Caribbean Basin suppliers and benefits from continued duty-free import treatment."
+   },
+   {
+    "ticker": "VFC",
+    "name": "V.F. Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "VF sources apparel from Caribbean Basin suppliers and benefits from continued duty-free treatment."
+   }
+  ]
+ },
+ "116-hr-1418": {
+  "material": false,
+  "companies": []
+ },
+ "116-s-151": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "T",
+    "name": "AT&T Inc.",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "As a major voice service provider it must implement STIR/SHAKEN call authentication and robocall blocking at its own cost."
+   },
+   {
+    "ticker": "VZ",
+    "name": "Verizon Communications Inc.",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "The law mandates call authentication deployment and free robocall-blocking services across its voice network, raising compliance costs."
+   },
+   {
+    "ticker": "CMCSA",
+    "name": "Comcast Corporation",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Its VoIP and voice services must adopt call authentication technology and meet FCC robocall mitigation requirements."
+   },
+   {
+    "ticker": "TMUS",
+    "name": "T-Mobile US, Inc.",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "It must implement caller authentication and provide call-blocking at no extra charge to consumers, adding compliance costs."
+   }
+  ]
+ },
+ "117-s-516": {
+  "material": false,
+  "companies": []
+ },
+ "116-hr-831": {
+  "material": false,
+  "companies": []
+ },
+ "117-hr-7352": {
+  "material": false,
+  "companies": []
+ },
+ "117-hr-7334": {
+  "material": false,
+  "companies": []
+ },
+ "117-s-164": {
+  "material": false,
+  "companies": []
+ },
+ "117-s-1294": {
+  "material": false,
+  "companies": []
+ },
+ "117-hr-6833": {
+  "material": false,
+  "companies": []
+ },
+ "117-s-5329": {
+  "material": false,
+  "companies": []
+ },
+ "117-s-5168": {
+  "material": false,
+  "companies": []
+ },
+ "117-hr-6899": {
+  "material": false,
+  "companies": []
+ },
+ "117-s-3580": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "ZIM",
+    "name": "ZIM Integrated Shipping Services",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "As a pure-play container carrier it faces FMC oversight of detention/demurrage fees and restrictions on refusing cargo, constraining its pricing and practices on U.S. trade lanes."
+   },
+   {
+    "ticker": "MATX",
+    "name": "Matson Inc.",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "As an ocean carrier serving U.S. trades, it is subject to new FMC authority over detention and demurrage charges and unreasonable-refusal-of-cargo rules."
+   },
+   {
+    "ticker": "DAC",
+    "name": "Danaos Corporation",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Its containership-charter business depends on liner customers whose fee revenue and practices are restricted by the law."
+   },
+   {
+    "ticker": "GSL",
+    "name": "Global Ship Lease",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Its charter income depends on liner operators whose fee and practice constraints could reduce their profitability."
+   }
+  ]
+ },
+ "117-hr-8454": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "GWPH",
+    "name": "GW Pharmaceuticals",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "GW Pharmaceuticals was acquired by Jazz in 2021 so it did not trade on the signing date, so this entry is invalid."
+   }
+  ]
+ },
+ "117-hr-4346": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Largest US-based leading-edge chipmaker building new domestic fabs, eligible for CHIPS grants and the 25% advanced manufacturing investment tax credit."
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron Technology",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "US memory manufacturer planning major domestic fab expansion that qualifies for CHIPS subsidies and the investment tax credit."
+   },
+   {
+    "ticker": "GFS",
+    "name": "GlobalFoundries",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "US-based foundry focused on mature-node production, a category the act specifically funds and prioritizes."
+   },
+   {
+    "ticker": "TXN",
+    "name": "Texas Instruments",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Building new US 300mm analog fabs that benefit from the 25% investment tax credit and mature-node incentives."
+   },
+   {
+    "ticker": "AMAT",
+    "name": "Applied Materials",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Semiconductor equipment demand rises as subsidized US fab construction drives tool purchases, and the tax credit covers equipment investment."
+   },
+   {
+    "ticker": "LRCX",
+    "name": "Lam Research",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Wafer fabrication equipment supplier positioned to benefit from incentivized domestic fab buildout."
+   }
+  ]
+ },
+ "117-s-2089": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "SYY",
+    "name": "Sysco Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The Act raises school meal reimbursement rates and extends nutrition waivers, supporting foodservice distribution volumes to school meal programs."
+   },
+   {
+    "ticker": "CMPGY",
+    "name": "Compass Group PLC (ADR)",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Higher federal reimbursements for school meals help the school foodservice contractor's Chartwells K-12 business."
+   }
+  ]
+ },
+ "117-hr-5376": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "BMY",
+    "name": "Bristol-Myers Squibb",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "Large Medicare Part D and Part B revenue from drugs like Eliquis and Opdivo makes it a prime target for price negotiation and inflation rebates."
+   },
+   {
+    "ticker": "MRK",
+    "name": "Merck & Co.",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "Key Medicare-heavy products such as Januvia and Keytruda are exposed to negotiation and rebate provisions."
+   },
+   {
+    "ticker": "AMGN",
+    "name": "Amgen",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "Its biologics, including Enbrel and Prolia, have substantial Medicare spending and face price negotiation and rebates."
+   },
+   {
+    "ticker": "PFE",
+    "name": "Pfizer",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Its Medicare drug portfolio (Eliquis partnership, Ibrance, Xeljanz) faces negotiation, inflation rebates and the Part D redesign."
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "As the largest repurchaser of its own stock, it bears the new 1% buyback excise tax and faces the 15% corporate minimum tax."
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Its very large buybacks are subject to the 1% excise tax, and its book income puts it under the 15% minimum tax."
+   }
+  ]
+ },
+ "117-s-1541": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "ICTC",
+    "name": "Securus (Aventiv)",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "placeholder"
+   }
+  ]
+ },
+ "117-hr-7776": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes multiyear procurement of Arleigh Burke Flight III destroyers and San Antonio/America-class amphibious ships and John Lewis-class oilers' shipbuilding support, which HII builds."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Benefits from Arleigh Burke destroyer multiyear authority (Bath Iron Works), John Lewis-class oilers (NASSCO), and munitions replenishment for Ukraine."
+   },
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Gains from CH-53K helicopter procurement (Sikorsky), F-22 and C-130 minimum inventory requirements, and multiyear munitions buys replenishing Ukraine stocks."
+   },
+   {
+    "ticker": "RTX",
+    "name": "Raytheon Technologies",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Munitions multiyear procurement and F-35 engine work (Pratt & Whitney) plus missile defense architecture support increase demand."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Authorizations for munitions, cyber, satellite protection and Guam air and missile defense architecture support its programs."
+   },
+   {
+    "ticker": "BA",
+    "name": "Boeing",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Law limits Navy divestment of EA-18G Growler aircraft and supports used commercial dual-use parts for derivative aircraft."
+   }
+  ]
+ },
+ "117-hr-7735": {
+  "material": false,
+  "companies": []
+ },
+ "117-hr-7535": {
+  "material": false,
+  "companies": []
+ },
+ "117-hr-2617": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The omnibus funds roughly $858 billion in FY2023 defense spending plus Ukraine support, which boosts procurement of its F-35, missile and munitions programs."
+   },
+   {
+    "ticker": "RTX",
+    "name": "RTX Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Ukraine aid and the defense appropriations fund replenishment of missile and air-defense systems such as Patriot and Stinger, which it produces."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Increased defense appropriations fund B-21, Sentinel and munitions programs that it leads."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The act funds shipbuilding, combat vehicles and artillery munitions replenishment in which it is a major supplier."
+   },
+   {
+    "ticker": "LHX",
+    "name": "L3Harris Technologies, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Higher defense and Ukraine-related appropriations support demand for its communications, missile and electronic systems."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Funding for additional Navy shipbuilding supports its naval shipyard revenues."
+   }
+  ]
+ },
+ "117-s-3405": {
+  "material": false,
+  "companies": []
+ },
+ "117-hr-8982": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "RB",
+    "name": "Reckitt Benckiser",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Reckitt's Mead Johnson makes Enfamil in the US, so duty-free imports of base powder could cut its input costs, though the ticker is a UK listing and not US-listed."
+   },
+   {
+    "ticker": "PBH",
+    "name": "Prestige Consumer Healthcare",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Prestige sells infant formula-adjacent products, but exposure to base powder tariffs is minimal."
+   }
+  ]
+ },
+ "117-hr-7791": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "ABT",
+    "name": "Abbott Laboratories",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "As the largest WIC infant formula contract holder and the recalled manufacturer, it faces new required recall remedies and supply-disruption protections in its state cost containment contracts."
+   },
+   {
+    "ticker": "MJN",
+    "name": "Reckitt Benckiser (Mead Johnson)",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Reckitt's Mead Johnson is a major WIC formula contract holder that would be subject to the new recall remedy requirements, but Mead Johnson was acquired in 2017 and does not trade under MJN, so this is unreliable."
+   }
+  ]
+ },
+ "117-s-2551": {
+  "material": false,
+  "companies": []
+ },
+ "117-hr-7691": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The act funds replenishment of US stocks and new procurement of Javelin and HIMARS/GMLRS systems, which Lockheed produces (with RTX for Javelin)."
+   },
+   {
+    "ticker": "RTX",
+    "name": "RTX Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Funding for Stinger missiles, Javelin (joint venture), and other munitions replenishment directly benefits Raytheon's backlog."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Appropriations for 155mm artillery ammunition and armored vehicle support flow to General Dynamics' ordnance and land systems units."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Defense funds for munitions, ammunition and weapons replenishment benefit Northrop's missile and ordnance businesses."
+   },
+   {
+    "ticker": "LHX",
+    "name": "L3Harris Technologies, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Funds for communications, electronic equipment, and drones for Ukraine and US stock replenishment support L3Harris sales."
+   }
+  ]
+ },
+ "117-hr-6256": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "DQ",
+    "name": "Daqo New Energy",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "Daqo produces polysilicon in Xinjiang, so its goods and downstream solar supply chain faced a rebuttable presumption of import ban."
+   },
+   {
+    "ticker": "CSIQ",
+    "name": "Canadian Solar",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "Its solar module supply chain relies on Xinjiang-sourced polysilicon, raising detention risk for US imports."
+   },
+   {
+    "ticker": "JKS",
+    "name": "JinkoSolar Holding",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "JinkoSolar sources polysilicon from Xinjiang and sells modules into the US, exposing shipments to CBP detention."
+   },
+   {
+    "ticker": "FSLR",
+    "name": "First Solar",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "First Solar's US-focused thin-film modules avoid Xinjiang polysilicon, so it gains as Chinese rivals face import restrictions."
+   },
+   {
+    "ticker": "NKE",
+    "name": "Nike",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Apparel and footwear supply chains with cotton and textile links to Xinjiang face heightened import scrutiny and compliance costs."
+   },
+   {
+    "ticker": "UAA",
+    "name": "Under Armour",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Apparel sourcing from Asia with possible Xinjiang cotton exposure raises detention risk and compliance costs."
+   }
+  ]
+ },
+ "117-hr-3237": {
+  "material": false,
+  "companies": []
+ },
+ "117-s-1605": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The FY2022 NDAA authorizes F-35 procurement and sustainment funding, which is Lockheed's largest program."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "The bill authorizes shipbuilding, including amphibious ships and submarines, which are core to General Dynamics' Marine Systems segment."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Amphibious shipbuilding procurement authority and added shipbuilding funding directly support Huntington Ingalls' naval programs."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Authorized funding for B-21, strategic deterrence and missile defense programs supports Northrop's backlog."
+   },
+   {
+    "ticker": "RTX",
+    "name": "Raytheon Technologies Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Authorized missile, air defense and F-35 engine-related funding benefits Raytheon's defense segments."
+   },
+   {
+    "ticker": "BA",
+    "name": "The Boeing Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The bill supports Boeing's defense aircraft and helicopter programs, including procurement authority for certain helicopters."
+   }
+  ]
+ },
+ "117-s-610": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "HCA",
+    "name": "HCA Healthcare",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Delaying the 2% Medicare sequester cut preserves Medicare reimbursement for its hospitals."
+   },
+   {
+    "ticker": "THC",
+    "name": "Tenet Healthcare",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Hospital operator avoids a 2% Medicare payment reduction through March 2022."
+   },
+   {
+    "ticker": "CYH",
+    "name": "Community Health Systems",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Hospital operator with substantial Medicare revenue benefits from sequester relief."
+   },
+   {
+    "ticker": "UHS",
+    "name": "Universal Health Services",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Acute care and behavioral hospitals retain full Medicare payments during the sequester moratorium."
+   },
+   {
+    "ticker": "DVA",
+    "name": "DaVita",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Dialysis provider benefits from avoiding Medicare payment cuts on its large Medicare patient base."
+   },
+   {
+    "ticker": "AMED",
+    "name": "Amedisys",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Home health and hospice revenue is heavily Medicare-funded and spared the 2% cut."
+   }
+  ]
+ },
+ "117-hr-1319": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "WMT",
+    "name": "Walmart Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Extended 15% SNAP benefit increase, expanded P-EBT and higher WIC cash-value vouchers boost grocery spending at its large food retail base."
+   },
+   {
+    "ticker": "KR",
+    "name": "The Kroger Co.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Higher SNAP, WIC and P-EBT benefits directly increase grocery purchases at its supermarkets."
+   },
+   {
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Increased food assistance benefits and online SNAP acceptance funding support grocery sales."
+   },
+   {
+    "ticker": "TGT",
+    "name": "Target Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Expanded SNAP and P-EBT benefits increase food and essentials spending, and online SNAP improvements aid its sales."
+   },
+   {
+    "ticker": "ACI",
+    "name": "Albertsons Companies, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Grocery chain with substantial SNAP and WIC redemptions that benefit from larger benefit amounts."
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Funding for online SNAP purchasing and EBT modernization supports its grocery e-commerce."
+   }
+  ]
+ },
+ "117-hr-3684": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "VMC",
+    "name": "Vulcan Materials Company",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Aggregates supplier whose demand rises with federally funded highway and bridge construction."
+   },
+   {
+    "ticker": "MLM",
+    "name": "Martin Marietta Materials",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Aggregates and cement producer that benefits from increased public road and bridge spending."
+   },
+   {
+    "ticker": "CAT",
+    "name": "Caterpillar Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Construction equipment demand rises with increased infrastructure project activity."
+   },
+   {
+    "ticker": "URI",
+    "name": "United Rentals, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Equipment rental demand rises with increased infrastructure construction."
+   },
+   {
+    "ticker": "PWR",
+    "name": "Quanta Services, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Grid reliability and power infrastructure funding boosts demand for its electric transmission contracting services."
+   },
+   {
+    "ticker": "NUE",
+    "name": "Nucor Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Steel demand rises from infrastructure construction, rebar and structural products."
+   }
+  ]
+ },
+ "117-hr-1799": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "SBSW",
+    "name": "Sandy Spring Bancorp",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Extending PPP lets banks keep originating PPP loans and earning processing fees through June 2021."
+   },
+   {
+    "ticker": "BKI",
+    "name": "Black Knight",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Placeholder removed"
+   }
+  ]
+ },
+ "117-hr-7108": {
+  "material": false,
+  "companies": []
+ },
+ "117-hr-2471": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "FY2022 defense appropriations and Ukraine supplemental funding boost procurement of weapons systems such as F-35, Javelin and Stinger missiles."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Increased defense topline funds major programs including the B-21 bomber, missile defense and munitions."
+   },
+   {
+    "ticker": "RTX",
+    "name": "Raytheon Technologies Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Ukraine defense equipment funding and higher DoD appropriations support demand for Stinger, Javelin (JV) and air defense missiles."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Higher defense appropriations fund submarines, combat vehicles and munitions."
+   },
+   {
+    "ticker": "MO",
+    "name": "Altria Group, Inc.",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "The law gives the FDA authority over synthetic nicotine products, expanding regulation of the tobacco and nicotine market."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Appropriations fund Navy shipbuilding programs that are the company's core business."
+   }
+  ]
+ },
+ "117-hr-3537": {
+  "material": false,
+  "companies": []
+ },
+ "117-hr-6968": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "VLO",
+    "name": "Valero Energy Corp",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Gulf Coast refiner that had bought Russian crude and fuel oil feedstock, so the ban forces it to replace those supplies."
+   },
+   {
+    "ticker": "PSX",
+    "name": "Phillips 66",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Refiner with some Russian crude and product imports that must be replaced under the ban."
+   },
+   {
+    "ticker": "MPC",
+    "name": "Marathon Petroleum Corp",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Large US refiner that had imported Russian crude and feedstocks and must now source them elsewhere."
+   },
+   {
+    "ticker": "XOM",
+    "name": "Exxon Mobil Corp",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Non-Russian crude and product producer that benefits from tighter supply and higher prices as Russian barrels are removed from the US market."
+   },
+   {
+    "ticker": "COP",
+    "name": "ConocoPhillips",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "US oil and gas producer that gains from higher prices and demand for non-Russian crude."
+   },
+   {
+    "ticker": "OXY",
+    "name": "Occidental Petroleum Corp",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "US shale producer that benefits from higher crude prices and demand for domestic supply."
+   }
+  ]
+ },
+ "117-s-415": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "ARNA",
+    "name": "Arena Pharmaceuticals",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Codifying the active-moiety reading preserves the FDA's narrower approach to new chemical exclusivity, which limits competition from follow-on versions of innovator molecules."
+   }
+  ]
+ },
+ "118-hr-2468": {
+  "material": false,
+  "companies": []
+ },
+ "117-sjres-14": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "XOM",
+    "name": "Exxon Mobil Corporation",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Nullifying the 2020 rule restored methane emission limits on new and modified oil and gas sources, raising compliance costs for large producers like Exxon."
+   },
+   {
+    "ticker": "EQT",
+    "name": "EQT Corporation",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "As the largest US natural gas producer, it faces higher costs for methane leak detection and controls on new and modified wells and equipment."
+   },
+   {
+    "ticker": "COP",
+    "name": "ConocoPhillips",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Reinstated methane standards on new and modified upstream sources raise its compliance costs."
+   },
+   {
+    "ticker": "PXD",
+    "name": "Pioneer Natural Resources Company",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Permian-focused operations with many new wells face added methane control and monitoring requirements."
+   },
+   {
+    "ticker": "EOG",
+    "name": "EOG Resources, Inc.",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Frequent new well development means more sources subject to reinstated methane limits."
+   },
+   {
+    "ticker": "KMI",
+    "name": "Kinder Morgan, Inc.",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Midstream compressor stations and pipelines regain methane regulation, raising compliance costs."
+   }
+  ]
+ },
+ "118-hr-1607": {
+  "material": false,
+  "companies": []
+ },
+ "118-hr-6513": {
+  "material": false,
+  "companies": []
+ },
+ "117-sjres-15": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LC",
+    "name": "LendingClub Corporation",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "The disapproved \"true lender\" rule had protected bank-partnership lending models, and LendingClub's loan origination was exposed to this uncertainty, although it later acquired its own bank charter."
+   },
+   {
+    "ticker": "UPST",
+    "name": "Upstart Holdings, Inc.",
+    "direction": "negative",
+    "exposure": "high",
+    "why": "Upstart originates loans through partner banks, so the rule's repeal removes a federal safe harbor against true-lender challenges to its model."
+   },
+   {
+    "ticker": "ENVA",
+    "name": "Enova International, Inc.",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Enova offers some online loans through bank partnerships that the rule would have shielded from state interest-rate challenges."
+   },
+   {
+    "ticker": "OPRT",
+    "name": "Oportun Financial Corporation",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "Oportun's lending depends on state-licensed and partner-bank structures that the repeal exposes to true-lender scrutiny."
+   }
+  ]
+ },
+ "118-hr-10545": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Provides emergency Navy funding for Virginia Class submarines and nuclear shipbuilding workforce wage improvements, directly benefiting HII's Newport News shipyard."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Electric Boat builds Columbia and Virginia Class submarines, which receive added funding and wage support under the act."
+   }
+  ]
+ },
+ "118-s-1648": {
+  "material": false,
+  "companies": []
+ },
+ "118-hr-5009": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes F-35 procurement (with delivery caps pending certifications) and CH-53K multiyear procurement through Sikorsky, giving it major authorized program funding."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes shipbuilding, submarine and combat vehicle procurement that flows to Electric Boat, Bath Iron Works, NASSCO and land systems."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes Navy shipbuilding funding for carriers, submarines and amphibious ships built at its yards."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes funding for B-21, Sentinel, missile defense and space programs where it is prime contractor."
+   },
+   {
+    "ticker": "RTX",
+    "name": "RTX Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes missile, munitions and air defense procurement plus F-35 engine and T408-related work involving Pratt & Whitney and Raytheon."
+   },
+   {
+    "ticker": "GE",
+    "name": "General Electric Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The CH-53K multiyear authorization includes T408 engines, which GE Aerospace supplies, along with other military engine programs."
+   }
+  ]
+ },
+ "118-hr-7377": {
+  "material": false,
+  "companies": []
+ },
+ "118-s-2228": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Intel is building large CHIPS Act-funded fabs in Arizona, Ohio and elsewhere, and the NEPA exemptions and categorical exclusions can speed permitting and cut costs."
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Micron's CHIPS-funded New York and Idaho memory fabs face less environmental review delay under the Act."
+   },
+   {
+    "ticker": "GFS",
+    "name": "GlobalFoundries Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "GlobalFoundries' CHIPS-funded expansions in New York and Vermont benefit from streamlined NEPA review."
+   },
+   {
+    "ticker": "TXN",
+    "name": "Texas Instruments Incorporated",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Texas Instruments' new CHIPS-funded fabs in Texas and Utah gain faster permitting from the exemptions."
+   }
+  ]
+ },
+ "118-s-870": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "OKLO",
+    "name": "Oklo Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Advanced reactor developer that benefits from reduced NRC licensing fees and DOE prizes covering first-of-a-kind advanced reactor licensing costs."
+   },
+   {
+    "ticker": "SMR",
+    "name": "NuScale Power Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Small modular reactor developer gains from lower NRC fees, streamlined licensing and export support for advanced reactors."
+   },
+   {
+    "ticker": "LEU",
+    "name": "Centrus Energy Corp.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Restrictions on Russian and Chinese-controlled enriched uranium fuel favor this domestic enrichment and HALEU supplier."
+   },
+   {
+    "ticker": "BWXT",
+    "name": "BWX Technologies, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Supplier of nuclear components and fuel for advanced reactors benefits from accelerated deployment and export promotion."
+   },
+   {
+    "ticker": "CCJ",
+    "name": "Cameco Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Uranium producer benefits from limits on Russian and Chinese nuclear fuel and expanded advanced reactor deployment."
+   },
+   {
+    "ticker": "UEC",
+    "name": "Uranium Energy Corp.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "US uranium miner benefits from restrictions on Russian and Chinese fuel and growth in nuclear deployment."
+   }
+  ]
+ },
+ "118-hr-3935": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "ACHR",
+    "name": "Archer Aviation Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The act directs FAA integration of advanced air mobility into the national airspace and its safety office, easing the certification and operating path for eVTOL developers like Archer."
+   },
+   {
+    "ticker": "JOBY",
+    "name": "Joby Aviation Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Provisions for advanced air mobility integration and powered-lift operations support Joby's pathway to certification and commercial service."
+   },
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Authorized multi-year FAA facilities and equipment funding and airspace modernization support air traffic control modernization contracts in which Lockheed participates."
+   },
+   {
+    "ticker": "BA",
+    "name": "The Boeing Company",
+    "direction": "negative",
+    "exposure": "medium",
+    "why": "The act increases FAA oversight of aircraft certification and manufacturers' safety management, raising compliance burdens for Boeing."
+   }
+  ]
+ },
+ "118-hr-7888": {
+  "material": false,
+  "companies": []
+ },
+ "118-hr-4366": {
+  "material": false,
+  "companies": []
+ },
+ "118-hr-1042": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LEU",
+    "name": "Centrus Energy Corp.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Centrus is a US-listed LEU supplier and Russian import ban removes competing Tenex supply while it is the main importer, and it expands its own HALEU/LEU enrichment prospects."
+   },
+   {
+    "ticker": "CCJ",
+    "name": "Cameco Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Cameco mines and sells uranium and fuel services (and co-owns Westinghouse), benefiting from reduced Russian competition for non-Russian uranium and conversion supply."
+   },
+   {
+    "ticker": "UEC",
+    "name": "Uranium Energy Corp.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "As a US uranium miner, it benefits from higher demand and prices for domestic uranium as Russian supply is restricted."
+   },
+   {
+    "ticker": "URG",
+    "name": "Ur-Energy Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Ur-Energy is a US uranium producer that benefits from reduced Russian supply and utilities seeking domestic sources."
+   },
+   {
+    "ticker": "UUUU",
+    "name": "Energy Fuels Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Energy Fuels is a US uranium producer positioned to benefit from the ban's tighter supply and higher uranium prices."
+   }
+  ]
+ },
+ "118-hr-2882": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "FY2024 defense appropriations fund procurement of F-35 aircraft, missiles and other major Lockheed programs."
+   },
+   {
+    "ticker": "RTX",
+    "name": "RTX Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Appropriated procurement and RDT&E funds for missiles, air defense and engines flow to RTX businesses."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Shipbuilding, submarine and combat vehicle procurement funding directly supports General Dynamics' Electric Boat, Bath Iron Works and land systems."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Funding for B-21 bomber, Sentinel ICBM, and space programs benefits Northrop."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Shipbuilding and conversion appropriations fund Navy carriers, destroyers and amphibious ships built by HII."
+   },
+   {
+    "ticker": "BA",
+    "name": "The Boeing Company",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Aircraft procurement appropriations fund Boeing platforms such as the F-15EX, KC-46 and helicopters."
+   }
+  ]
+ },
+ "118-hr-815": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Funds replenishment of munitions and air defense and missile systems (PAC-3, GMLRS, F-16 related support, ATACMS) and Israeli missile defense procurement that Lockheed produces."
+   },
+   {
+    "ticker": "RTX",
+    "name": "RTX Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Funding to replace Patriot, Stinger, AMRAAM, SM-series missiles and co-produce Iron Dome (Tamir interceptors) benefits Raytheon's missile and air defense lines."
+   },
+   {
+    "ticker": "GD",
+    "name": "General Dynamics Corporation",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Appropriations for 155mm artillery shell production and replacement of armored vehicle and munitions stocks flow to GD's Ordnance and Tactical Systems and combat vehicle units."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Replenishment of munitions, rocket motors, and IBCS and air defense related systems supports Northrop's weapons and missile defense revenue."
+   },
+   {
+    "ticker": "LHX",
+    "name": "L3Harris Technologies, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Funds for munitions industrial base, rocket motors via Aerojet Rocketdyne, and communications and ISR equipment replenishment increase demand for L3Harris products."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Indo-Pacific funding includes submarine industrial base investments that support HII's shipbuilding business."
+   }
+  ]
+ },
+ "118-hr-4004": {
+  "material": false,
+  "companies": []
+ },
+ "118-hr-2670": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "GD",
+    "name": "General Dynamics",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizes multiyear procurement of 13 Virginia class submarines built by Electric Boat, plus other shipbuilding and combat vehicle funding."
+   },
+   {
+    "ticker": "HII",
+    "name": "Huntington Ingalls Industries",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "As Virginia class co-builder and a major Navy shipbuilder, it benefits from the multiyear submarine authorization and ship procurement."
+   },
+   {
+    "ticker": "LMT",
+    "name": "Lockheed Martin",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Authorizations for F-35, missiles, C-130 retention, and HH-60W helicopter production lines support its major programs."
+   },
+   {
+    "ticker": "RTX",
+    "name": "RTX Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Munitions, missile and aircraft engine procurement authorizations boost demand for its products."
+   },
+   {
+    "ticker": "NOC",
+    "name": "Northrop Grumman",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "Provisions retaining RQ-4 Global Hawk and B-1 aircraft and funding the B-21 and over-the-horizon radar support its programs."
+   },
+   {
+    "ticker": "BA",
+    "name": "Boeing",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Provisions for F-15E retention, KC-46 and E-7 acquisition, and V-22 upgrades (shared with Bell) support its defense programs."
+   }
+  ]
+ },
+ "118-s-2787": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "TMUS",
+    "name": "T-Mobile US, Inc.",
+    "direction": "positive",
+    "exposure": "high",
+    "why": "T-Mobile won 2.5 GHz spectrum licenses in Auction 108 that the FCC could not issue until the act temporarily restored its processing authority."
+   },
+   {
+    "ticker": "CHTR",
+    "name": "Charter Communications, Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Charter was a winning bidder in the earlier auctions whose pending licenses could be granted under the act."
+   },
+   {
+    "ticker": "T",
+    "name": "AT&T Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "AT&T held pending licenses from previously auctioned bands that the FCC could now process."
+   },
+   {
+    "ticker": "VZ",
+    "name": "Verizon Communications Inc.",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "Verizon had pending licenses from previously auctioned bands that the FCC could now process."
+   }
+  ]
+ },
+ "118-hr-3746": {
+  "material": true,
+  "companies": [
+   {
+    "ticker": "NAVI",
+    "name": "Navient Corporation",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The Act ended the pandemic-era federal student loan payment pause, restarting repayments and servicing volume for student loan servicers like Navient."
+   },
+   {
+    "ticker": "SLM",
+    "name": "SLM Corporation (Sallie Mae)",
+    "direction": "positive",
+    "exposure": "medium",
+    "why": "The Act ended the federal student loan payment pause, which was expected to improve private student lending conditions and borrower repayment."
+   }
+  ]
+ }
+}

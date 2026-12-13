@@ -1,0 +1,9 @@
+# Never upload secrets or local state
+.env*
+!.env.example
+.cache
+.clerk
+.next
+node_modules
+# Precedent build work files (only data/*.json is used at runtime)
+data/precedents
